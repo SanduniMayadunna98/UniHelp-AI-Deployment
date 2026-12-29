@@ -1,0 +1,23 @@
+test_boundary (test_system.GateTests.test_boundary) ... ok
+test_float_boundary (test_system.GateTests.test_float_boundary) ... ok
+test_good (test_system.GateTests.test_good) ... ok
+test_good_register (test_system.GateTests.test_good_register) ... ok
+test_low_accuracy (test_system.GateTests.test_low_accuracy) ... ok
+test_low_f1 (test_system.GateTests.test_low_f1) ... ok
+test_malformed (test_system.GateTests.test_malformed) ... ok
+test_poor (test_system.GateTests.test_poor) ... ok
+test_reject_no_registration (test_system.GateTests.test_reject_no_registration) ... ok
+test_bad_schema (test_system.SafetyTests.test_bad_schema) ... ok
+test_injection (test_system.SafetyTests.test_injection) ... ok
+test_invalid_json (test_system.SafetyTests.test_invalid_json) ... ok
+test_output_pii (test_system.SafetyTests.test_output_pii) ... ok
+test_pii (test_system.SafetyTests.test_pii) ... ok
+test_timeout (test_system.SafetyTests.test_timeout) ... ok
+test_unapproved_deploy (test_system.SafetyTests.test_unapproved_deploy) ... ok
+test_unsafe (test_system.SafetyTests.test_unsafe) ... ok
+test_valid (test_system.SafetyTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.002s
+
+OK

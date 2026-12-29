@@ -1,0 +1,12 @@
+LOCAL REGISTRY: local-aec268ea706a
+Unapproved deployment blocked: Approved versions only
+Explicit local demo approval: Approved
+Local deployed version: local-aec268ea706a
+Verified SHA-256: True
+Fixture-only FM: no managed foundation model was called.
+Sanitized prompt data: My email is [EMAIL]. Student ID [STUDENT_ID]. I cannot connect to campus Wi-Fi.
+Unauthenticated request: 401 {'error': 'Unauthorized'}
+NORMAL HTTP 200 {"status": "ok", "provider": "local_fixture", "version": "local-aec268ea706a", "category": "Account Access", "response": {"summary": "Account Access support request", "suggested_response": "Use the official university account recovery page or contact the support team.", "requires_human_review": true}}
+UNSAFE HTTP 200 {"status": "safe_fallback", "provider": "local_fixture", "version": "local-aec268ea706a", "category": "Account Access", "response": {"summary": "Manual review required", "suggested_response": "Automated assistance is unavailable. Refer this ticket to the university IT support team for manual review.", "requires_human_review": true}}
+INVALID HTTP 200 {"status": "safe_fallback", "provider": "local_fixture", "version": "local-aec268ea706a", "category": "Account Access", "response": {"summary": "Manual review required", "suggested_response": "Automated assistance is unavailable. Refer this ticket to the university IT support team for manual review.", "requires_human_review": true}}
+TIMEOUT HTTP 200 {"status": "safe_fallback", "provider": "local_fixture", "version": "local-aec268ea706a", "category": "Account Access", "response": {"summary": "Manual review required", "suggested_response": "Automated assistance is unavailable. Refer this ticket to the university IT support team for manual review.", "requires_human_review": true}}

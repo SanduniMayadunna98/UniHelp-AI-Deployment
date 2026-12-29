@@ -1,0 +1,201 @@
+ticket_id,description,category,template_group,prediction,correct
+T0522,the compiler displays an installation error. please help me resolve this issue.,Software Issues,Software Issues_7,Software Issues,True
+T0412,please help me. microsoft word keeps crashing. please help me resolve this issue.,Software Issues,Software Issues_1,Account Access,False
+T0528,"hello it support, the compiler displays an installation error. i noticed this problem today.",Software Issues,Software Issues_7,Software Issues,True
+T0211,please help me. i cannot connect to university wi-fi.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0987,"hello it support, the recorded lecture is not playing on the lms. please help me resolve this issue.",LMS Issues,LMS Issues_10,LMS Issues,True
+T0903,i cannot download lecture notes from the lms. i noticed this problem today.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0199,i am experiencing a problem. my student portal says invalid username. this is affecting my academic work.,Account Access,Account Access_10,Account Access,True
+T0902,i cannot download lecture notes from the lms. please help me resolve this issue.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0602,my laptop keyboard is not responding. please help me resolve this issue.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0618,i am experiencing a problem. my laptop keyboard is not responding. i noticed this problem today.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0210,"hello it support, i cannot connect to university wi-fi. could you please assist me?",Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0605,my laptop keyboard is not responding. could you please assist me?,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0999,i am experiencing a problem. the recorded lecture is not playing on the lms. this is affecting my academic work.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0523,the compiler displays an installation error. i noticed this problem today.,Software Issues,Software Issues_7,Software Issues,True
+T0219,i am experiencing a problem. i cannot connect to university wi-fi. this is affecting my academic work.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0788,"hello it support, my computer webcam is not working. i noticed this problem today.",Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0257,i am experiencing a problem. the wireless network keeps disconnecting. please help me resolve this issue.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0918,i am experiencing a problem. i cannot download lecture notes from the lms. i noticed this problem today.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0529,"hello it support, the compiler displays an installation error. this is affecting my academic work.",Software Issues,Software Issues_7,Software Issues,True
+T0986,"hello it support, the recorded lecture is not playing on the lms.",LMS Issues,LMS Issues_10,LMS Issues,True
+T0185,my student portal says invalid username. could you please assist me?,Account Access,Account Access_10,Account Access,True
+T0535,please help me. the compiler displays an installation error. could you please assist me?,Software Issues,Software Issues_7,Software Issues,True
+T0996,i am experiencing a problem. the recorded lecture is not playing on the lms.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0530,"hello it support, the compiler displays an installation error. could you please assist me?",Software Issues,Software Issues_7,Software Issues,True
+T0216,i am experiencing a problem. i cannot connect to university wi-fi.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0248,"hello it support, the wireless network keeps disconnecting. i noticed this problem today.",Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0915,please help me. i cannot download lecture notes from the lms. could you please assist me?,LMS Issues,LMS Issues_6,LMS Issues,True
+T0245,the wireless network keeps disconnecting. could you please assist me?,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0159,i am experiencing a problem. my account has been disabled. this is affecting my academic work.,Account Access,Account Access_8,Account Access,True
+T0990,"hello it support, the recorded lecture is not playing on the lms. could you please assist me?",LMS Issues,LMS Issues_10,LMS Issues,True
+T0255,please help me. the wireless network keeps disconnecting. could you please assist me?,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0260,i am experiencing a problem. the wireless network keeps disconnecting. could you please assist me?,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0527,"hello it support, the compiler displays an installation error. please help me resolve this issue.",Software Issues,Software Issues_7,Software Issues,True
+T0200,i am experiencing a problem. my student portal says invalid username. could you please assist me?,Account Access,Account Access_10,Account Access,True
+T0214,please help me. i cannot connect to university wi-fi. this is affecting my academic work.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0409,"hello it support, microsoft word keeps crashing. this is affecting my academic work.",Software Issues,Software Issues_1,Account Access,False
+T0209,"hello it support, i cannot connect to university wi-fi. this is affecting my academic work.",Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0614,please help me. my laptop keyboard is not responding. this is affecting my academic work.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0536,i am experiencing a problem. the compiler displays an installation error.,Software Issues,Software Issues_7,Software Issues,True
+T0919,i am experiencing a problem. i cannot download lecture notes from the lms. this is affecting my academic work.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0142,my account has been disabled. please help me resolve this issue.,Account Access,Account Access_8,Account Access,True
+T0250,"hello it support, the wireless network keeps disconnecting. could you please assist me?",Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0908,"hello it support, i cannot download lecture notes from the lms. i noticed this problem today.",LMS Issues,LMS Issues_6,LMS Issues,True
+T0905,i cannot download lecture notes from the lms. could you please assist me?,LMS Issues,LMS Issues_6,LMS Issues,True
+T0537,i am experiencing a problem. the compiler displays an installation error. please help me resolve this issue.,Software Issues,Software Issues_7,Software Issues,True
+T0995,please help me. the recorded lecture is not playing on the lms. could you please assist me?,LMS Issues,LMS Issues_10,LMS Issues,True
+T0193,please help me. my student portal says invalid username. i noticed this problem today.,Account Access,Account Access_10,Account Access,True
+T0205,i cannot connect to university wi-fi. could you please assist me?,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0800,i am experiencing a problem. my computer webcam is not working. could you please assist me?,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0992,please help me. the recorded lecture is not playing on the lms. please help me resolve this issue.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0790,"hello it support, my computer webcam is not working. could you please assist me?",Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0917,i am experiencing a problem. i cannot download lecture notes from the lms. please help me resolve this issue.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0799,i am experiencing a problem. my computer webcam is not working. this is affecting my academic work.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0901,i cannot download lecture notes from the lms.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0251,please help me. the wireless network keeps disconnecting.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0524,the compiler displays an installation error. this is affecting my academic work.,Software Issues,Software Issues_7,Software Issues,True
+T0197,i am experiencing a problem. my student portal says invalid username. please help me resolve this issue.,Account Access,Account Access_10,Account Access,True
+T0604,my laptop keyboard is not responding. this is affecting my academic work.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0784,my computer webcam is not working. this is affecting my academic work.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0798,i am experiencing a problem. my computer webcam is not working. i noticed this problem today.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0212,please help me. i cannot connect to university wi-fi. please help me resolve this issue.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0797,i am experiencing a problem. my computer webcam is not working. please help me resolve this issue.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0156,i am experiencing a problem. my account has been disabled.,Account Access,Account Access_8,Account Access,True
+T0531,please help me. the compiler displays an installation error.,Software Issues,Software Issues_7,Software Issues,True
+T0213,please help me. i cannot connect to university wi-fi. i noticed this problem today.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0149,"hello it support, my account has been disabled. this is affecting my academic work.",Account Access,Account Access_8,Account Access,True
+T0533,please help me. the compiler displays an installation error. i noticed this problem today.,Software Issues,Software Issues_7,Software Issues,True
+T0405,microsoft word keeps crashing. could you please assist me?,Software Issues,Software Issues_1,Account Access,False
+T0904,i cannot download lecture notes from the lms. this is affecting my academic work.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0182,my student portal says invalid username. please help me resolve this issue.,Account Access,Account Access_10,Account Access,True
+T0145,my account has been disabled. could you please assist me?,Account Access,Account Access_8,Account Access,True
+T0194,please help me. my student portal says invalid username. this is affecting my academic work.,Account Access,Account Access_10,Account Access,True
+T0141,my account has been disabled.,Account Access,Account Access_8,Account Access,True
+T0911,please help me. i cannot download lecture notes from the lms.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0146,"hello it support, my account has been disabled.",Account Access,Account Access_8,Account Access,True
+T0793,please help me. my computer webcam is not working. i noticed this problem today.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0991,please help me. the recorded lecture is not playing on the lms.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0186,"hello it support, my student portal says invalid username.",Account Access,Account Access_10,Account Access,True
+T0406,"hello it support, microsoft word keeps crashing.",Software Issues,Software Issues_1,Account Access,False
+T0998,i am experiencing a problem. the recorded lecture is not playing on the lms. i noticed this problem today.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0540,i am experiencing a problem. the compiler displays an installation error. could you please assist me?,Software Issues,Software Issues_7,Software Issues,True
+T0532,please help me. the compiler displays an installation error. please help me resolve this issue.,Software Issues,Software Issues_7,Software Issues,True
+T0619,i am experiencing a problem. my laptop keyboard is not responding. this is affecting my academic work.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0782,my computer webcam is not working. please help me resolve this issue.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0183,my student portal says invalid username. i noticed this problem today.,Account Access,Account Access_10,Account Access,True
+T0616,i am experiencing a problem. my laptop keyboard is not responding.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0249,"hello it support, the wireless network keeps disconnecting. this is affecting my academic work.",Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0413,please help me. microsoft word keeps crashing. i noticed this problem today.,Software Issues,Software Issues_1,Account Access,False
+T0418,i am experiencing a problem. microsoft word keeps crashing. i noticed this problem today.,Software Issues,Software Issues_1,Account Access,False
+T0526,"hello it support, the compiler displays an installation error.",Software Issues,Software Issues_7,Software Issues,True
+T0410,"hello it support, microsoft word keeps crashing. could you please assist me?",Software Issues,Software Issues_1,Account Access,False
+T0989,"hello it support, the recorded lecture is not playing on the lms. this is affecting my academic work.",LMS Issues,LMS Issues_10,LMS Issues,True
+T0606,"hello it support, my laptop keyboard is not responding.",Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0612,please help me. my laptop keyboard is not responding. please help me resolve this issue.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0534,please help me. the compiler displays an installation error. this is affecting my academic work.,Software Issues,Software Issues_7,Software Issues,True
+T0417,i am experiencing a problem. microsoft word keeps crashing. please help me resolve this issue.,Software Issues,Software Issues_1,Account Access,False
+T0912,please help me. i cannot download lecture notes from the lms. please help me resolve this issue.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0794,please help me. my computer webcam is not working. this is affecting my academic work.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0258,i am experiencing a problem. the wireless network keeps disconnecting. i noticed this problem today.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0539,i am experiencing a problem. the compiler displays an installation error. this is affecting my academic work.,Software Issues,Software Issues_7,Software Issues,True
+T0984,the recorded lecture is not playing on the lms. this is affecting my academic work.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0204,i cannot connect to university wi-fi. this is affecting my academic work.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0154,please help me. my account has been disabled. this is affecting my academic work.,Account Access,Account Access_8,Account Access,True
+T0189,"hello it support, my student portal says invalid username. this is affecting my academic work.",Account Access,Account Access_10,Account Access,True
+T0913,please help me. i cannot download lecture notes from the lms. i noticed this problem today.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0196,i am experiencing a problem. my student portal says invalid username.,Account Access,Account Access_10,Account Access,True
+T1000,i am experiencing a problem. the recorded lecture is not playing on the lms. could you please assist me?,LMS Issues,LMS Issues_10,LMS Issues,True
+T0150,"hello it support, my account has been disabled. could you please assist me?",Account Access,Account Access_8,Account Access,True
+T0787,"hello it support, my computer webcam is not working. please help me resolve this issue.",Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0143,my account has been disabled. i noticed this problem today.,Account Access,Account Access_8,Account Access,True
+T0791,please help me. my computer webcam is not working.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0408,"hello it support, microsoft word keeps crashing. i noticed this problem today.",Software Issues,Software Issues_1,Account Access,False
+T0538,i am experiencing a problem. the compiler displays an installation error. i noticed this problem today.,Software Issues,Software Issues_7,Software Issues,True
+T0246,"hello it support, the wireless network keeps disconnecting.",Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0155,please help me. my account has been disabled. could you please assist me?,Account Access,Account Access_8,Account Access,True
+T0603,my laptop keyboard is not responding. i noticed this problem today.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0256,i am experiencing a problem. the wireless network keeps disconnecting.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0191,please help me. my student portal says invalid username.,Account Access,Account Access_10,Account Access,True
+T0617,i am experiencing a problem. my laptop keyboard is not responding. please help me resolve this issue.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0607,"hello it support, my laptop keyboard is not responding. please help me resolve this issue.",Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0181,my student portal says invalid username.,Account Access,Account Access_10,Account Access,True
+T0985,the recorded lecture is not playing on the lms. could you please assist me?,LMS Issues,LMS Issues_10,LMS Issues,True
+T0910,"hello it support, i cannot download lecture notes from the lms. could you please assist me?",LMS Issues,LMS Issues_6,LMS Issues,True
+T0158,i am experiencing a problem. my account has been disabled. i noticed this problem today.,Account Access,Account Access_8,Account Access,True
+T0195,please help me. my student portal says invalid username. could you please assist me?,Account Access,Account Access_10,Account Access,True
+T0909,"hello it support, i cannot download lecture notes from the lms. this is affecting my academic work.",LMS Issues,LMS Issues_6,LMS Issues,True
+T0153,please help me. my account has been disabled. i noticed this problem today.,Account Access,Account Access_8,Account Access,True
+T0994,please help me. the recorded lecture is not playing on the lms. this is affecting my academic work.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0420,i am experiencing a problem. microsoft word keeps crashing. could you please assist me?,Software Issues,Software Issues_1,Account Access,False
+T0781,my computer webcam is not working.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0152,please help me. my account has been disabled. please help me resolve this issue.,Account Access,Account Access_8,Account Access,True
+T0404,microsoft word keeps crashing. this is affecting my academic work.,Software Issues,Software Issues_1,Account Access,False
+T0208,"hello it support, i cannot connect to university wi-fi. i noticed this problem today.",Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0254,please help me. the wireless network keeps disconnecting. this is affecting my academic work.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0611,please help me. my laptop keyboard is not responding.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0415,please help me. microsoft word keeps crashing. could you please assist me?,Software Issues,Software Issues_1,Account Access,False
+T0151,please help me. my account has been disabled.,Account Access,Account Access_8,Account Access,True
+T0789,"hello it support, my computer webcam is not working. this is affecting my academic work.",Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0148,"hello it support, my account has been disabled. i noticed this problem today.",Account Access,Account Access_8,Account Access,True
+T0147,"hello it support, my account has been disabled. please help me resolve this issue.",Account Access,Account Access_8,Account Access,True
+T0187,"hello it support, my student portal says invalid username. please help me resolve this issue.",Account Access,Account Access_10,Account Access,True
+T0609,"hello it support, my laptop keyboard is not responding. this is affecting my academic work.",Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0144,my account has been disabled. this is affecting my academic work.,Account Access,Account Access_8,Account Access,True
+T0198,i am experiencing a problem. my student portal says invalid username. i noticed this problem today.,Account Access,Account Access_10,Account Access,True
+T0610,"hello it support, my laptop keyboard is not responding. could you please assist me?",Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0401,microsoft word keeps crashing.,Software Issues,Software Issues_1,Account Access,False
+T0184,my student portal says invalid username. this is affecting my academic work.,Account Access,Account Access_10,Account Access,True
+T0203,i cannot connect to university wi-fi. i noticed this problem today.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0247,"hello it support, the wireless network keeps disconnecting. please help me resolve this issue.",Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0416,i am experiencing a problem. microsoft word keeps crashing.,Software Issues,Software Issues_1,Account Access,False
+T0907,"hello it support, i cannot download lecture notes from the lms. please help me resolve this issue.",LMS Issues,LMS Issues_6,LMS Issues,True
+T0403,microsoft word keeps crashing. i noticed this problem today.,Software Issues,Software Issues_1,Account Access,False
+T0785,my computer webcam is not working. could you please assist me?,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0914,please help me. i cannot download lecture notes from the lms. this is affecting my academic work.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0220,i am experiencing a problem. i cannot connect to university wi-fi. could you please assist me?,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0916,i am experiencing a problem. i cannot download lecture notes from the lms.,LMS Issues,LMS Issues_6,LMS Issues,True
+T0920,i am experiencing a problem. i cannot download lecture notes from the lms. could you please assist me?,LMS Issues,LMS Issues_6,LMS Issues,True
+T0608,"hello it support, my laptop keyboard is not responding. i noticed this problem today.",Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0982,the recorded lecture is not playing on the lms. please help me resolve this issue.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0786,"hello it support, my computer webcam is not working.",Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0411,please help me. microsoft word keeps crashing.,Software Issues,Software Issues_1,Account Access,False
+T0259,i am experiencing a problem. the wireless network keeps disconnecting. this is affecting my academic work.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0988,"hello it support, the recorded lecture is not playing on the lms. i noticed this problem today.",LMS Issues,LMS Issues_10,LMS Issues,True
+T0906,"hello it support, i cannot download lecture notes from the lms.",LMS Issues,LMS Issues_6,LMS Issues,True
+T0620,i am experiencing a problem. my laptop keyboard is not responding. could you please assist me?,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0796,i am experiencing a problem. my computer webcam is not working.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0243,the wireless network keeps disconnecting. i noticed this problem today.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0160,i am experiencing a problem. my account has been disabled. could you please assist me?,Account Access,Account Access_8,Account Access,True
+T0525,the compiler displays an installation error. could you please assist me?,Software Issues,Software Issues_7,Software Issues,True
+T0241,the wireless network keeps disconnecting.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0207,"hello it support, i cannot connect to university wi-fi. please help me resolve this issue.",Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0795,please help me. my computer webcam is not working. could you please assist me?,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0218,i am experiencing a problem. i cannot connect to university wi-fi. i noticed this problem today.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0613,please help me. my laptop keyboard is not responding. i noticed this problem today.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0407,"hello it support, microsoft word keeps crashing. please help me resolve this issue.",Software Issues,Software Issues_1,Account Access,False
+T0201,i cannot connect to university wi-fi.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0419,i am experiencing a problem. microsoft word keeps crashing. this is affecting my academic work.,Software Issues,Software Issues_1,Account Access,False
+T0521,the compiler displays an installation error.,Software Issues,Software Issues_7,Software Issues,True
+T0157,i am experiencing a problem. my account has been disabled. please help me resolve this issue.,Account Access,Account Access_8,Account Access,True
+T0188,"hello it support, my student portal says invalid username. i noticed this problem today.",Account Access,Account Access_10,Account Access,True
+T0217,i am experiencing a problem. i cannot connect to university wi-fi. please help me resolve this issue.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0792,please help me. my computer webcam is not working. please help me resolve this issue.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0252,please help me. the wireless network keeps disconnecting. please help me resolve this issue.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0997,i am experiencing a problem. the recorded lecture is not playing on the lms. please help me resolve this issue.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0202,i cannot connect to university wi-fi. please help me resolve this issue.,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0402,microsoft word keeps crashing. please help me resolve this issue.,Software Issues,Software Issues_1,Account Access,False
+T0983,the recorded lecture is not playing on the lms. i noticed this problem today.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0206,"hello it support, i cannot connect to university wi-fi.",Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0242,the wireless network keeps disconnecting. please help me resolve this issue.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0601,my laptop keyboard is not responding.,Hardware Issues,Hardware Issues_1,Hardware Issues,True
+T0993,please help me. the recorded lecture is not playing on the lms. i noticed this problem today.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0981,the recorded lecture is not playing on the lms.,LMS Issues,LMS Issues_10,LMS Issues,True
+T0244,the wireless network keeps disconnecting. this is affecting my academic work.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0190,"hello it support, my student portal says invalid username. could you please assist me?",Account Access,Account Access_10,Account Access,True
+T0783,my computer webcam is not working. i noticed this problem today.,Hardware Issues,Hardware Issues_10,Hardware Issues,True
+T0253,please help me. the wireless network keeps disconnecting. i noticed this problem today.,Network Connectivity,Network Connectivity_3,Network Connectivity,True
+T0192,please help me. my student portal says invalid username. please help me resolve this issue.,Account Access,Account Access_10,Account Access,True
+T0414,please help me. microsoft word keeps crashing. this is affecting my academic work.,Software Issues,Software Issues_1,Account Access,False
+T0215,please help me. i cannot connect to university wi-fi. could you please assist me?,Network Connectivity,Network Connectivity_1,Network Connectivity,True
+T0615,please help me. my laptop keyboard is not responding. could you please assist me?,Hardware Issues,Hardware Issues_1,Hardware Issues,True

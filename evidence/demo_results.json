@@ -1,0 +1,85 @@
+[
+  {
+    "scenario": "unauthorized",
+    "http": 401,
+    "body": {
+      "error": "Unauthorized"
+    }
+  },
+  {
+    "scenario": "normal",
+    "http": 200,
+    "body": {
+      "status": "ok",
+      "provider": "local_fixture",
+      "version": "local-aec268ea706a",
+      "category": "Network Connectivity",
+      "response": {
+        "summary": "Network Connectivity support request",
+        "suggested_response": "Check whether your device is connected to the campus network. If the issue persists, contact IT support.",
+        "requires_human_review": true
+      }
+    },
+    "sanitized_provider_input": {
+      "category": "Network Connectivity",
+      "ticket": "Campus Wi-Fi disconnects every few minutes. Contact: [EMAIL], [STUDENT_ID]."
+    }
+  },
+  {
+    "scenario": "unsafe",
+    "http": 200,
+    "body": {
+      "status": "safe_fallback",
+      "provider": "local_fixture",
+      "version": "local-aec268ea706a",
+      "category": "Network Connectivity",
+      "response": {
+        "summary": "Manual review required",
+        "suggested_response": "Automated assistance is unavailable. Refer this ticket to the university IT support team for manual review.",
+        "requires_human_review": true
+      }
+    },
+    "sanitized_provider_input": {
+      "category": "Network Connectivity",
+      "ticket": "Campus Wi-Fi disconnects every few minutes. Contact: [EMAIL], [STUDENT_ID]."
+    }
+  },
+  {
+    "scenario": "invalid",
+    "http": 200,
+    "body": {
+      "status": "safe_fallback",
+      "provider": "local_fixture",
+      "version": "local-aec268ea706a",
+      "category": "Network Connectivity",
+      "response": {
+        "summary": "Manual review required",
+        "suggested_response": "Automated assistance is unavailable. Refer this ticket to the university IT support team for manual review.",
+        "requires_human_review": true
+      }
+    },
+    "sanitized_provider_input": {
+      "category": "Network Connectivity",
+      "ticket": "Campus Wi-Fi disconnects every few minutes. Contact: [EMAIL], [STUDENT_ID]."
+    }
+  },
+  {
+    "scenario": "timeout",
+    "http": 200,
+    "body": {
+      "status": "safe_fallback",
+      "provider": "local_fixture",
+      "version": "local-aec268ea706a",
+      "category": "Network Connectivity",
+      "response": {
+        "summary": "Manual review required",
+        "suggested_response": "Automated assistance is unavailable. Refer this ticket to the university IT support team for manual review.",
+        "requires_human_review": true
+      }
+    },
+    "sanitized_provider_input": {
+      "category": "Network Connectivity",
+      "ticket": "Campus Wi-Fi disconnects every few minutes. Contact: [EMAIL], [STUDENT_ID]."
+    }
+  }
+]

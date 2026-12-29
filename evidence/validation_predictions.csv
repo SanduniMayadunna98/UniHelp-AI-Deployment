@@ -1,0 +1,201 @@
+ticket_id,description,category,template_group,prediction,correct
+T0738,i am experiencing a problem. the computer speakers have no sound. i noticed this problem today.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0860,i am experiencing a problem. my online quiz is not loading. could you please assist me?,LMS Issues,LMS Issues_3,LMS Issues,True
+T0077,i am experiencing a problem. my account verification failed. please help me resolve this issue.,Account Access,Account Access_4,Account Access,True
+T0900,i am experiencing a problem. my assignment submission failed. could you please assist me?,LMS Issues,LMS Issues_5,LMS Issues,True
+T0884,my assignment submission failed. this is affecting my academic work.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0550,"hello it support, my antivirus application is not updating. could you please assist me?",Software Issues,Software Issues_8,Software Issues,True
+T0175,please help me. my password reset link has expired. could you please assist me?,Account Access,Account Access_9,Account Access,True
+T0347,"hello it support, the campus wireless signal is weak. please help me resolve this issue.",Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0278,i am experiencing a problem. my laptop cannot obtain an ip address. i noticed this problem today.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0571,please help me. the pdf reader keeps closing.,Software Issues,Software Issues_9,Network Connectivity,False
+T0262,my laptop cannot obtain an ip address. please help me resolve this issue.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0579,i am experiencing a problem. the pdf reader keeps closing. this is affecting my academic work.,Software Issues,Software Issues_9,Network Connectivity,False
+T0543,my antivirus application is not updating. i noticed this problem today.,Software Issues,Software Issues_8,Software Issues,True
+T0071,please help me. my account verification failed.,Account Access,Account Access_4,Account Access,True
+T0544,my antivirus application is not updating. this is affecting my academic work.,Software Issues,Software Issues_8,Software Issues,True
+T0653,please help me. my mouse is not functioning. i noticed this problem today.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0067,"hello it support, my account verification failed. please help me resolve this issue.",Account Access,Account Access_4,Account Access,True
+T0276,i am experiencing a problem. my laptop cannot obtain an ip address.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0068,"hello it support, my account verification failed. i noticed this problem today.",Account Access,Account Access_4,Account Access,True
+T0549,"hello it support, my antivirus application is not updating. this is affecting my academic work.",Software Issues,Software Issues_8,Software Issues,True
+T0064,my account verification failed. this is affecting my academic work.,Account Access,Account Access_4,Account Access,True
+T0352,please help me. the campus wireless signal is weak. please help me resolve this issue.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0645,my mouse is not functioning. could you please assist me?,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0555,please help me. my antivirus application is not updating. could you please assist me?,Software Issues,Software Issues_8,Software Issues,True
+T0169,"hello it support, my password reset link has expired. this is affecting my academic work.",Account Access,Account Access_9,Account Access,True
+T0893,please help me. my assignment submission failed. i noticed this problem today.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0261,my laptop cannot obtain an ip address.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0560,i am experiencing a problem. my antivirus application is not updating. could you please assist me?,Software Issues,Software Issues_8,Software Issues,True
+T0850,"hello it support, my online quiz is not loading. could you please assist me?",LMS Issues,LMS Issues_3,LMS Issues,True
+T0266,"hello it support, my laptop cannot obtain an ip address.",Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0073,please help me. my account verification failed. i noticed this problem today.,Account Access,Account Access_4,Account Access,True
+T0722,the computer speakers have no sound. please help me resolve this issue.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0894,please help me. my assignment submission failed. this is affecting my academic work.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0644,my mouse is not functioning. this is affecting my academic work.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0061,my account verification failed.,Account Access,Account Access_4,Account Access,True
+T0885,my assignment submission failed. could you please assist me?,LMS Issues,LMS Issues_5,LMS Issues,True
+T0650,"hello it support, my mouse is not functioning. could you please assist me?",Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0651,please help me. my mouse is not functioning.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0846,"hello it support, my online quiz is not loading.",LMS Issues,LMS Issues_3,LMS Issues,True
+T0356,i am experiencing a problem. the campus wireless signal is weak.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0657,i am experiencing a problem. my mouse is not functioning. please help me resolve this issue.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0079,i am experiencing a problem. my account verification failed. this is affecting my academic work.,Account Access,Account Access_4,Account Access,True
+T0558,i am experiencing a problem. my antivirus application is not updating. i noticed this problem today.,Software Issues,Software Issues_8,Software Issues,True
+T0166,"hello it support, my password reset link has expired.",Account Access,Account Access_9,Account Access,True
+T0066,"hello it support, my account verification failed.",Account Access,Account Access_4,Account Access,True
+T0656,i am experiencing a problem. my mouse is not functioning.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0735,please help me. the computer speakers have no sound. could you please assist me?,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0897,i am experiencing a problem. my assignment submission failed. please help me resolve this issue.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0545,my antivirus application is not updating. could you please assist me?,Software Issues,Software Issues_8,Software Issues,True
+T0351,please help me. the campus wireless signal is weak.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0345,the campus wireless signal is weak. could you please assist me?,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0576,i am experiencing a problem. the pdf reader keeps closing.,Software Issues,Software Issues_9,Network Connectivity,False
+T0078,i am experiencing a problem. my account verification failed. i noticed this problem today.,Account Access,Account Access_4,Account Access,True
+T0895,please help me. my assignment submission failed. could you please assist me?,LMS Issues,LMS Issues_5,LMS Issues,True
+T0732,please help me. the computer speakers have no sound. please help me resolve this issue.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0267,"hello it support, my laptop cannot obtain an ip address. please help me resolve this issue.",Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0358,i am experiencing a problem. the campus wireless signal is weak. i noticed this problem today.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0360,i am experiencing a problem. the campus wireless signal is weak. could you please assist me?,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0542,my antivirus application is not updating. please help me resolve this issue.,Software Issues,Software Issues_8,Software Issues,True
+T0577,i am experiencing a problem. the pdf reader keeps closing. please help me resolve this issue.,Software Issues,Software Issues_9,Network Connectivity,False
+T0568,"hello it support, the pdf reader keeps closing. i noticed this problem today.",Software Issues,Software Issues_9,Network Connectivity,False
+T0353,please help me. the campus wireless signal is weak. i noticed this problem today.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0729,"hello it support, the computer speakers have no sound. this is affecting my academic work.",Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0080,i am experiencing a problem. my account verification failed. could you please assist me?,Account Access,Account Access_4,Account Access,True
+T0343,the campus wireless signal is weak. i noticed this problem today.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0723,the computer speakers have no sound. i noticed this problem today.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0548,"hello it support, my antivirus application is not updating. i noticed this problem today.",Software Issues,Software Issues_8,Software Issues,True
+T0173,please help me. my password reset link has expired. i noticed this problem today.,Account Access,Account Access_9,Account Access,True
+T0553,please help me. my antivirus application is not updating. i noticed this problem today.,Software Issues,Software Issues_8,Software Issues,True
+T0275,please help me. my laptop cannot obtain an ip address. could you please assist me?,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0896,i am experiencing a problem. my assignment submission failed.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0070,"hello it support, my account verification failed. could you please assist me?",Account Access,Account Access_4,Account Access,True
+T0165,my password reset link has expired. could you please assist me?,Account Access,Account Access_9,Account Access,True
+T0853,please help me. my online quiz is not loading. i noticed this problem today.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0170,"hello it support, my password reset link has expired. could you please assist me?",Account Access,Account Access_9,Account Access,True
+T0174,please help me. my password reset link has expired. this is affecting my academic work.,Account Access,Account Access_9,Account Access,True
+T0074,please help me. my account verification failed. this is affecting my academic work.,Account Access,Account Access_4,Account Access,True
+T0265,my laptop cannot obtain an ip address. could you please assist me?,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0569,"hello it support, the pdf reader keeps closing. this is affecting my academic work.",Software Issues,Software Issues_9,Network Connectivity,False
+T0062,my account verification failed. please help me resolve this issue.,Account Access,Account Access_4,Account Access,True
+T0273,please help me. my laptop cannot obtain an ip address. i noticed this problem today.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0355,please help me. the campus wireless signal is weak. could you please assist me?,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0279,i am experiencing a problem. my laptop cannot obtain an ip address. this is affecting my academic work.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0882,my assignment submission failed. please help me resolve this issue.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0573,please help me. the pdf reader keeps closing. i noticed this problem today.,Software Issues,Software Issues_9,Network Connectivity,False
+T0654,please help me. my mouse is not functioning. this is affecting my academic work.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0546,"hello it support, my antivirus application is not updating.",Software Issues,Software Issues_8,Software Issues,True
+T0177,i am experiencing a problem. my password reset link has expired. please help me resolve this issue.,Account Access,Account Access_9,Account Access,True
+T0164,my password reset link has expired. this is affecting my academic work.,Account Access,Account Access_9,Account Access,True
+T0886,"hello it support, my assignment submission failed.",LMS Issues,LMS Issues_5,LMS Issues,True
+T0075,please help me. my account verification failed. could you please assist me?,Account Access,Account Access_4,Account Access,True
+T0168,"hello it support, my password reset link has expired. i noticed this problem today.",Account Access,Account Access_9,Account Access,True
+T0179,i am experiencing a problem. my password reset link has expired. this is affecting my academic work.,Account Access,Account Access_9,Account Access,True
+T0883,my assignment submission failed. i noticed this problem today.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0178,i am experiencing a problem. my password reset link has expired. i noticed this problem today.,Account Access,Account Access_9,Account Access,True
+T0180,i am experiencing a problem. my password reset link has expired. could you please assist me?,Account Access,Account Access_9,Account Access,True
+T0357,i am experiencing a problem. the campus wireless signal is weak. please help me resolve this issue.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0341,the campus wireless signal is weak.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0552,please help me. my antivirus application is not updating. please help me resolve this issue.,Software Issues,Software Issues_8,Software Issues,True
+T0559,i am experiencing a problem. my antivirus application is not updating. this is affecting my academic work.,Software Issues,Software Issues_8,Software Issues,True
+T0069,"hello it support, my account verification failed. this is affecting my academic work.",Account Access,Account Access_4,Account Access,True
+T0845,my online quiz is not loading. could you please assist me?,LMS Issues,LMS Issues_3,LMS Issues,True
+T0076,i am experiencing a problem. my account verification failed.,Account Access,Account Access_4,Account Access,True
+T0731,please help me. the computer speakers have no sound.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0272,please help me. my laptop cannot obtain an ip address. please help me resolve this issue.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0269,"hello it support, my laptop cannot obtain an ip address. this is affecting my academic work.",Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0350,"hello it support, the campus wireless signal is weak. could you please assist me?",Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0737,i am experiencing a problem. the computer speakers have no sound. please help me resolve this issue.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0264,my laptop cannot obtain an ip address. this is affecting my academic work.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0342,the campus wireless signal is weak. please help me resolve this issue.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0354,please help me. the campus wireless signal is weak. this is affecting my academic work.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0176,i am experiencing a problem. my password reset link has expired.,Account Access,Account Access_9,Account Access,True
+T0859,i am experiencing a problem. my online quiz is not loading. this is affecting my academic work.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0570,"hello it support, the pdf reader keeps closing. could you please assist me?",Software Issues,Software Issues_9,Network Connectivity,False
+T0658,i am experiencing a problem. my mouse is not functioning. i noticed this problem today.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0724,the computer speakers have no sound. this is affecting my academic work.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0852,please help me. my online quiz is not loading. please help me resolve this issue.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0172,please help me. my password reset link has expired. please help me resolve this issue.,Account Access,Account Access_9,Account Access,True
+T0851,please help me. my online quiz is not loading.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0842,my online quiz is not loading. please help me resolve this issue.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0855,please help me. my online quiz is not loading. could you please assist me?,LMS Issues,LMS Issues_3,LMS Issues,True
+T0580,i am experiencing a problem. the pdf reader keeps closing. could you please assist me?,Software Issues,Software Issues_9,Network Connectivity,False
+T0163,my password reset link has expired. i noticed this problem today.,Account Access,Account Access_9,Account Access,True
+T0659,i am experiencing a problem. my mouse is not functioning. this is affecting my academic work.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0844,my online quiz is not loading. this is affecting my academic work.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0652,please help me. my mouse is not functioning. please help me resolve this issue.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0572,please help me. the pdf reader keeps closing. please help me resolve this issue.,Software Issues,Software Issues_9,Network Connectivity,False
+T0733,please help me. the computer speakers have no sound. i noticed this problem today.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0892,please help me. my assignment submission failed. please help me resolve this issue.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0263,my laptop cannot obtain an ip address. i noticed this problem today.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0641,my mouse is not functioning.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0890,"hello it support, my assignment submission failed. could you please assist me?",LMS Issues,LMS Issues_5,LMS Issues,True
+T0551,please help me. my antivirus application is not updating.,Software Issues,Software Issues_8,Software Issues,True
+T0887,"hello it support, my assignment submission failed. please help me resolve this issue.",LMS Issues,LMS Issues_5,LMS Issues,True
+T0721,the computer speakers have no sound.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0740,i am experiencing a problem. the computer speakers have no sound. could you please assist me?,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0660,i am experiencing a problem. my mouse is not functioning. could you please assist me?,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0349,"hello it support, the campus wireless signal is weak. this is affecting my academic work.",Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0854,please help me. my online quiz is not loading. this is affecting my academic work.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0280,i am experiencing a problem. my laptop cannot obtain an ip address. could you please assist me?,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0888,"hello it support, my assignment submission failed. i noticed this problem today.",LMS Issues,LMS Issues_5,LMS Issues,True
+T0736,i am experiencing a problem. the computer speakers have no sound.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0642,my mouse is not functioning. please help me resolve this issue.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0268,"hello it support, my laptop cannot obtain an ip address. i noticed this problem today.",Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0843,my online quiz is not loading. i noticed this problem today.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0649,"hello it support, my mouse is not functioning. this is affecting my academic work.",Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0899,i am experiencing a problem. my assignment submission failed. this is affecting my academic work.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0359,i am experiencing a problem. the campus wireless signal is weak. this is affecting my academic work.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0348,"hello it support, the campus wireless signal is weak. i noticed this problem today.",Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0856,i am experiencing a problem. my online quiz is not loading.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0646,"hello it support, my mouse is not functioning.",Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0847,"hello it support, my online quiz is not loading. please help me resolve this issue.",LMS Issues,LMS Issues_3,LMS Issues,True
+T0557,i am experiencing a problem. my antivirus application is not updating. please help me resolve this issue.,Software Issues,Software Issues_8,Software Issues,True
+T0578,i am experiencing a problem. the pdf reader keeps closing. i noticed this problem today.,Software Issues,Software Issues_9,Network Connectivity,False
+T0541,my antivirus application is not updating.,Software Issues,Software Issues_8,Software Issues,True
+T0171,please help me. my password reset link has expired.,Account Access,Account Access_9,Account Access,True
+T0655,please help me. my mouse is not functioning. could you please assist me?,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0891,please help me. my assignment submission failed.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0858,i am experiencing a problem. my online quiz is not loading. i noticed this problem today.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0848,"hello it support, my online quiz is not loading. i noticed this problem today.",LMS Issues,LMS Issues_3,LMS Issues,True
+T0734,please help me. the computer speakers have no sound. this is affecting my academic work.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0564,the pdf reader keeps closing. this is affecting my academic work.,Software Issues,Software Issues_9,Network Connectivity,False
+T0575,please help me. the pdf reader keeps closing. could you please assist me?,Software Issues,Software Issues_9,Network Connectivity,False
+T0554,please help me. my antivirus application is not updating. this is affecting my academic work.,Software Issues,Software Issues_8,Software Issues,True
+T0889,"hello it support, my assignment submission failed. this is affecting my academic work.",LMS Issues,LMS Issues_5,LMS Issues,True
+T0849,"hello it support, my online quiz is not loading. this is affecting my academic work.",LMS Issues,LMS Issues_3,LMS Issues,True
+T0643,my mouse is not functioning. i noticed this problem today.,Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0739,i am experiencing a problem. the computer speakers have no sound. this is affecting my academic work.,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0547,"hello it support, my antivirus application is not updating. please help me resolve this issue.",Software Issues,Software Issues_8,Software Issues,True
+T0726,"hello it support, the computer speakers have no sound.",Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0728,"hello it support, the computer speakers have no sound. i noticed this problem today.",Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0574,please help me. the pdf reader keeps closing. this is affecting my academic work.,Software Issues,Software Issues_9,Network Connectivity,False
+T0881,my assignment submission failed.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0063,my account verification failed. i noticed this problem today.,Account Access,Account Access_4,Account Access,True
+T0648,"hello it support, my mouse is not functioning. i noticed this problem today.",Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0065,my account verification failed. could you please assist me?,Account Access,Account Access_4,Account Access,True
+T0725,the computer speakers have no sound. could you please assist me?,Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0727,"hello it support, the computer speakers have no sound. please help me resolve this issue.",Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0270,"hello it support, my laptop cannot obtain an ip address. could you please assist me?",Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0162,my password reset link has expired. please help me resolve this issue.,Account Access,Account Access_9,Account Access,True
+T0556,i am experiencing a problem. my antivirus application is not updating.,Software Issues,Software Issues_8,Software Issues,True
+T0730,"hello it support, the computer speakers have no sound. could you please assist me?",Hardware Issues,Hardware Issues_7,Hardware Issues,True
+T0566,"hello it support, the pdf reader keeps closing.",Software Issues,Software Issues_9,Network Connectivity,False
+T0562,the pdf reader keeps closing. please help me resolve this issue.,Software Issues,Software Issues_9,Network Connectivity,False
+T0898,i am experiencing a problem. my assignment submission failed. i noticed this problem today.,LMS Issues,LMS Issues_5,LMS Issues,True
+T0565,the pdf reader keeps closing. could you please assist me?,Software Issues,Software Issues_9,Network Connectivity,False
+T0346,"hello it support, the campus wireless signal is weak.",Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0274,please help me. my laptop cannot obtain an ip address. this is affecting my academic work.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0167,"hello it support, my password reset link has expired. please help me resolve this issue.",Account Access,Account Access_9,Account Access,True
+T0841,my online quiz is not loading.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0647,"hello it support, my mouse is not functioning. please help me resolve this issue.",Hardware Issues,Hardware Issues_3,Hardware Issues,True
+T0567,"hello it support, the pdf reader keeps closing. please help me resolve this issue.",Software Issues,Software Issues_9,Network Connectivity,False
+T0563,the pdf reader keeps closing. i noticed this problem today.,Software Issues,Software Issues_9,Network Connectivity,False
+T0561,the pdf reader keeps closing.,Software Issues,Software Issues_9,Network Connectivity,False
+T0857,i am experiencing a problem. my online quiz is not loading. please help me resolve this issue.,LMS Issues,LMS Issues_3,LMS Issues,True
+T0161,my password reset link has expired.,Account Access,Account Access_9,Account Access,True
+T0277,i am experiencing a problem. my laptop cannot obtain an ip address. please help me resolve this issue.,Network Connectivity,Network Connectivity_4,Hardware Issues,False
+T0344,the campus wireless signal is weak. this is affecting my academic work.,Network Connectivity,Network Connectivity_8,Network Connectivity,True
+T0072,please help me. my account verification failed. please help me resolve this issue.,Account Access,Account Access_4,Account Access,True
+T0271,please help me. my laptop cannot obtain an ip address.,Network Connectivity,Network Connectivity_4,Hardware Issues,False

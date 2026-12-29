@@ -1,0 +1,601 @@
+ticket_id,description,category,template_group
+T0741,my usb port is not detecting devices.,Hardware Issues,Hardware Issues_8
+T0661,the printer is not printing documents.,Hardware Issues,Hardware Issues_4
+T0679,i am experiencing a problem. the printer is not printing documents. this is affecting my academic work.,Hardware Issues,Hardware Issues_4
+T0627,"hello it support, the computer monitor is not working. please help me resolve this issue.",Hardware Issues,Hardware Issues_2
+T0514,please help me. i cannot update my installed software. this is affecting my academic work.,Software Issues,Software Issues_6
+T0137,i am experiencing a problem. i cannot access my university mailbox. please help me resolve this issue.,Account Access,Account Access_7
+T0812,please help me. i cannot upload my assignment to the lms. please help me resolve this issue.,LMS Issues,LMS Issues_1
+T0637,i am experiencing a problem. the computer monitor is not working. please help me resolve this issue.,Hardware Issues,Hardware Issues_2
+T0974,please help me. the quiz submission button is not working. this is affecting my academic work.,LMS Issues,LMS Issues_9
+T0939,i am experiencing a problem. the lms is not displaying my grades. this is affecting my academic work.,LMS Issues,LMS Issues_7
+T0281,the university vpn is not connecting.,Network Connectivity,Network Connectivity_5
+T0762,the projector is not displaying anything. please help me resolve this issue.,Hardware Issues,Hardware Issues_9
+T0320,i am experiencing a problem. the network connection is unavailable. could you please assist me?,Network Connectivity,Network Connectivity_6
+T0372,please help me. websites are not loading on campus wi-fi. please help me resolve this issue.,Network Connectivity,Network Connectivity_9
+T0236,i am experiencing a problem. the internet connection is very slow.,Network Connectivity,Network Connectivity_2
+T0102,my new university account is not activated. please help me resolve this issue.,Account Access,Account Access_6
+T0948,"hello it support, my online course page is unavailable. i noticed this problem today.",LMS Issues,LMS Issues_8
+T0140,i am experiencing a problem. i cannot access my university mailbox. could you please assist me?,Account Access,Account Access_7
+T0622,the computer monitor is not working. please help me resolve this issue.,Hardware Issues,Hardware Issues_2
+T0500,i am experiencing a problem. the application is not responding. could you please assist me?,Software Issues,Software Issues_5
+T0371,please help me. websites are not loading on campus wi-fi.,Network Connectivity,Network Connectivity_9
+T0688,"hello it support, my laptop battery is not charging. i noticed this problem today.",Hardware Issues,Hardware Issues_5
+T0585,the programming software freezes during use. could you please assist me?,Software Issues,Software Issues_10
+T0060,i am experiencing a problem. i cannot sign in to my student portal. could you please assist me?,Account Access,Account Access_3
+T0329,"hello it support, the ethernet connection is not working. this is affecting my academic work.",Network Connectivity,Network Connectivity_7
+T0097,i am experiencing a problem. i need to reset my login credentials. please help me resolve this issue.,Account Access,Account Access_5
+T0313,please help me. the network connection is unavailable. i noticed this problem today.,Network Connectivity,Network Connectivity_6
+T0975,please help me. the quiz submission button is not working. could you please assist me?,LMS Issues,LMS Issues_9
+T0300,i am experiencing a problem. the university vpn is not connecting. could you please assist me?,Network Connectivity,Network Connectivity_5
+T0925,the lms is not displaying my grades. could you please assist me?,LMS Issues,LMS Issues_7
+T0440,i am experiencing a problem. i cannot install python. could you please assist me?,Software Issues,Software Issues_2
+T0838,i am experiencing a problem. lecture materials are missing from the lms. i noticed this problem today.,LMS Issues,LMS Issues_2
+T0880,i am experiencing a problem. the lms does not show my enrolled module. could you please assist me?,LMS Issues,LMS Issues_4
+T0024,my university account is locked. this is affecting my academic work.,Account Access,Account Access_2
+T0031,please help me. my university account is locked.,Account Access,Account Access_2
+T0011,please help me. i forgot my university email password.,Account Access,Account Access_1
+T0222,the internet connection is very slow. please help me resolve this issue.,Network Connectivity,Network Connectivity_2
+T0821,lecture materials are missing from the lms.,LMS Issues,LMS Issues_2
+T0297,i am experiencing a problem. the university vpn is not connecting. please help me resolve this issue.,Network Connectivity,Network Connectivity_5
+T0055,please help me. i cannot sign in to my student portal. could you please assist me?,Account Access,Account Access_3
+T0693,please help me. my laptop battery is not charging. i noticed this problem today.,Hardware Issues,Hardware Issues_5
+T0663,the printer is not printing documents. i noticed this problem today.,Hardware Issues,Hardware Issues_4
+T0867,"hello it support, the lms does not show my enrolled module. please help me resolve this issue.",LMS Issues,LMS Issues_4
+T0108,"hello it support, my new university account is not activated. i noticed this problem today.",Account Access,Account Access_6
+T0494,please help me. the application is not responding. this is affecting my academic work.,Software Issues,Software Issues_5
+T0591,please help me. the programming software freezes during use.,Software Issues,Software Issues_10
+T0742,my usb port is not detecting devices. please help me resolve this issue.,Hardware Issues,Hardware Issues_8
+T0293,please help me. the university vpn is not connecting. i noticed this problem today.,Network Connectivity,Network Connectivity_5
+T0290,"hello it support, the university vpn is not connecting. could you please assist me?",Network Connectivity,Network Connectivity_5
+T0040,i am experiencing a problem. my university account is locked. could you please assist me?,Account Access,Account Access_2
+T0590,"hello it support, the programming software freezes during use. could you please assist me?",Software Issues,Software Issues_10
+T0308,"hello it support, the network connection is unavailable. i noticed this problem today.",Network Connectivity,Network Connectivity_6
+T0680,i am experiencing a problem. the printer is not printing documents. could you please assist me?,Hardware Issues,Hardware Issues_4
+T0319,i am experiencing a problem. the network connection is unavailable. this is affecting my academic work.,Network Connectivity,Network Connectivity_6
+T0715,please help me. the computer keeps overheating. could you please assist me?,Hardware Issues,Hardware Issues_6
+T0754,please help me. my usb port is not detecting devices. this is affecting my academic work.,Hardware Issues,Hardware Issues_8
+T0328,"hello it support, the ethernet connection is not working. i noticed this problem today.",Network Connectivity,Network Connectivity_7
+T0383,the network connection keeps timing out. i noticed this problem today.,Network Connectivity,Network Connectivity_10
+T0452,please help me. visual studio code is not opening. please help me resolve this issue.,Software Issues,Software Issues_3
+T0437,i am experiencing a problem. i cannot install python. please help me resolve this issue.,Software Issues,Software Issues_2
+T0765,the projector is not displaying anything. could you please assist me?,Hardware Issues,Hardware Issues_9
+T0089,"hello it support, i need to reset my login credentials. this is affecting my academic work.",Account Access,Account Access_5
+T0827,"hello it support, lecture materials are missing from the lms. please help me resolve this issue.",LMS Issues,LMS Issues_2
+T0717,i am experiencing a problem. the computer keeps overheating. please help me resolve this issue.,Hardware Issues,Hardware Issues_6
+T0937,i am experiencing a problem. the lms is not displaying my grades. please help me resolve this issue.,LMS Issues,LMS Issues_7
+T0636,i am experiencing a problem. the computer monitor is not working.,Hardware Issues,Hardware Issues_2
+T0960,i am experiencing a problem. my online course page is unavailable. could you please assist me?,LMS Issues,LMS Issues_8
+T0824,lecture materials are missing from the lms. this is affecting my academic work.,LMS Issues,LMS Issues_2
+T0817,i am experiencing a problem. i cannot upload my assignment to the lms. please help me resolve this issue.,LMS Issues,LMS Issues_1
+T0087,"hello it support, i need to reset my login credentials. please help me resolve this issue.",Account Access,Account Access_5
+T0433,please help me. i cannot install python. i noticed this problem today.,Software Issues,Software Issues_2
+T0979,i am experiencing a problem. the quiz submission button is not working. this is affecting my academic work.,LMS Issues,LMS Issues_9
+T0295,please help me. the university vpn is not connecting. could you please assist me?,Network Connectivity,Network Connectivity_5
+T0426,"hello it support, i cannot install python.",Software Issues,Software Issues_2
+T0714,please help me. the computer keeps overheating. this is affecting my academic work.,Hardware Issues,Hardware Issues_6
+T0238,i am experiencing a problem. the internet connection is very slow. i noticed this problem today.,Network Connectivity,Network Connectivity_2
+T0584,the programming software freezes during use. this is affecting my academic work.,Software Issues,Software Issues_10
+T0446,"hello it support, visual studio code is not opening.",Software Issues,Software Issues_3
+T0868,"hello it support, the lms does not show my enrolled module. i noticed this problem today.",LMS Issues,LMS Issues_4
+T0801,i cannot upload my assignment to the lms.,LMS Issues,LMS Issues_1
+T0600,i am experiencing a problem. the programming software freezes during use. could you please assist me?,Software Issues,Software Issues_10
+T0056,i am experiencing a problem. i cannot sign in to my student portal.,Account Access,Account Access_3
+T0121,i cannot access my university mailbox.,Account Access,Account Access_7
+T0026,"hello it support, my university account is locked.",Account Access,Account Access_2
+T0045,i cannot sign in to my student portal. could you please assist me?,Account Access,Account Access_3
+T0282,the university vpn is not connecting. please help me resolve this issue.,Network Connectivity,Network Connectivity_5
+T0811,please help me. i cannot upload my assignment to the lms.,LMS Issues,LMS Issues_1
+T0823,lecture materials are missing from the lms. i noticed this problem today.,LMS Issues,LMS Issues_2
+T0322,the ethernet connection is not working. please help me resolve this issue.,Network Connectivity,Network Connectivity_7
+T0978,i am experiencing a problem. the quiz submission button is not working. i noticed this problem today.,LMS Issues,LMS Issues_9
+T0430,"hello it support, i cannot install python. could you please assist me?",Software Issues,Software Issues_2
+T0942,my online course page is unavailable. please help me resolve this issue.,LMS Issues,LMS Issues_8
+T0463,my software licence has expired. i noticed this problem today.,Software Issues,Software Issues_4
+T0310,"hello it support, the network connection is unavailable. could you please assist me?",Network Connectivity,Network Connectivity_6
+T0698,i am experiencing a problem. my laptop battery is not charging. i noticed this problem today.,Hardware Issues,Hardware Issues_5
+T0596,i am experiencing a problem. the programming software freezes during use.,Software Issues,Software Issues_10
+T0768,"hello it support, the projector is not displaying anything. i noticed this problem today.",Hardware Issues,Hardware Issues_9
+T0866,"hello it support, the lms does not show my enrolled module.",LMS Issues,LMS Issues_4
+T0669,"hello it support, the printer is not printing documents. this is affecting my academic work.",Hardware Issues,Hardware Issues_4
+T0299,i am experiencing a problem. the university vpn is not connecting. this is affecting my academic work.,Network Connectivity,Network Connectivity_5
+T0690,"hello it support, my laptop battery is not charging. could you please assist me?",Hardware Issues,Hardware Issues_5
+T0315,please help me. the network connection is unavailable. could you please assist me?,Network Connectivity,Network Connectivity_6
+T0311,please help me. the network connection is unavailable.,Network Connectivity,Network Connectivity_6
+T0362,websites are not loading on campus wi-fi. please help me resolve this issue.,Network Connectivity,Network Connectivity_9
+T0480,i am experiencing a problem. my software licence has expired. could you please assist me?,Software Issues,Software Issues_4
+T0111,please help me. my new university account is not activated.,Account Access,Account Access_6
+T0487,"hello it support, the application is not responding. please help me resolve this issue.",Software Issues,Software Issues_5
+T0364,websites are not loading on campus wi-fi. this is affecting my academic work.,Network Connectivity,Network Connectivity_9
+T0803,i cannot upload my assignment to the lms. i noticed this problem today.,LMS Issues,LMS Issues_1
+T0678,i am experiencing a problem. the printer is not printing documents. i noticed this problem today.,Hardware Issues,Hardware Issues_4
+T0495,please help me. the application is not responding. could you please assist me?,Software Issues,Software Issues_5
+T0671,please help me. the printer is not printing documents.,Hardware Issues,Hardware Issues_4
+T0378,i am experiencing a problem. websites are not loading on campus wi-fi. i noticed this problem today.,Network Connectivity,Network Connectivity_9
+T0138,i am experiencing a problem. i cannot access my university mailbox. i noticed this problem today.,Account Access,Account Access_7
+T0366,"hello it support, websites are not loading on campus wi-fi.",Network Connectivity,Network Connectivity_9
+T0943,my online course page is unavailable. i noticed this problem today.,LMS Issues,LMS Issues_8
+T0750,"hello it support, my usb port is not detecting devices. could you please assist me?",Hardware Issues,Hardware Issues_8
+T0949,"hello it support, my online course page is unavailable. this is affecting my academic work.",LMS Issues,LMS Issues_8
+T0830,"hello it support, lecture materials are missing from the lms. could you please assist me?",LMS Issues,LMS Issues_2
+T0333,please help me. the ethernet connection is not working. i noticed this problem today.,Network Connectivity,Network Connectivity_7
+T0030,"hello it support, my university account is locked. could you please assist me?",Account Access,Account Access_2
+T0696,i am experiencing a problem. my laptop battery is not charging.,Hardware Issues,Hardware Issues_5
+T0837,i am experiencing a problem. lecture materials are missing from the lms. please help me resolve this issue.,LMS Issues,LMS Issues_2
+T0597,i am experiencing a problem. the programming software freezes during use. please help me resolve this issue.,Software Issues,Software Issues_10
+T0496,i am experiencing a problem. the application is not responding.,Software Issues,Software Issues_5
+T0825,lecture materials are missing from the lms. could you please assist me?,LMS Issues,LMS Issues_2
+T0926,"hello it support, the lms is not displaying my grades.",LMS Issues,LMS Issues_7
+T0828,"hello it support, lecture materials are missing from the lms. i noticed this problem today.",LMS Issues,LMS Issues_2
+T0332,please help me. the ethernet connection is not working. please help me resolve this issue.,Network Connectivity,Network Connectivity_7
+T0665,the printer is not printing documents. could you please assist me?,Hardware Issues,Hardware Issues_4
+T0709,"hello it support, the computer keeps overheating. this is affecting my academic work.",Hardware Issues,Hardware Issues_6
+T0306,"hello it support, the network connection is unavailable.",Network Connectivity,Network Connectivity_6
+T0976,i am experiencing a problem. the quiz submission button is not working.,LMS Issues,LMS Issues_9
+T0050,"hello it support, i cannot sign in to my student portal. could you please assist me?",Account Access,Account Access_3
+T0003,i forgot my university email password. i noticed this problem today.,Account Access,Account Access_1
+T0482,the application is not responding. please help me resolve this issue.,Software Issues,Software Issues_5
+T0034,please help me. my university account is locked. this is affecting my academic work.,Account Access,Account Access_2
+T0032,please help me. my university account is locked. please help me resolve this issue.,Account Access,Account Access_2
+T0232,please help me. the internet connection is very slow. please help me resolve this issue.,Network Connectivity,Network Connectivity_2
+T0964,the quiz submission button is not working. this is affecting my academic work.,LMS Issues,LMS Issues_9
+T0334,please help me. the ethernet connection is not working. this is affecting my academic work.,Network Connectivity,Network Connectivity_7
+T0004,i forgot my university email password. this is affecting my academic work.,Account Access,Account Access_1
+T0515,please help me. i cannot update my installed software. could you please assist me?,Software Issues,Software Issues_6
+T0307,"hello it support, the network connection is unavailable. please help me resolve this issue.",Network Connectivity,Network Connectivity_6
+T0110,"hello it support, my new university account is not activated. could you please assist me?",Account Access,Account Access_6
+T0431,please help me. i cannot install python.,Software Issues,Software Issues_2
+T0085,i need to reset my login credentials. could you please assist me?,Account Access,Account Access_5
+T0287,"hello it support, the university vpn is not connecting. please help me resolve this issue.",Network Connectivity,Network Connectivity_5
+T0083,i need to reset my login credentials. i noticed this problem today.,Account Access,Account Access_5
+T0399,i am experiencing a problem. the network connection keeps timing out. this is affecting my academic work.,Network Connectivity,Network Connectivity_10
+T0324,the ethernet connection is not working. this is affecting my academic work.,Network Connectivity,Network Connectivity_7
+T0520,i am experiencing a problem. i cannot update my installed software. could you please assist me?,Software Issues,Software Issues_6
+T0923,the lms is not displaying my grades. i noticed this problem today.,LMS Issues,LMS Issues_7
+T0006,"hello it support, i forgot my university email password.",Account Access,Account Access_1
+T0466,"hello it support, my software licence has expired.",Software Issues,Software Issues_4
+T0098,i am experiencing a problem. i need to reset my login credentials. i noticed this problem today.,Account Access,Account Access_5
+T0869,"hello it support, the lms does not show my enrolled module. this is affecting my academic work.",LMS Issues,LMS Issues_4
+T0381,the network connection keeps timing out.,Network Connectivity,Network Connectivity_10
+T0632,please help me. the computer monitor is not working. please help me resolve this issue.,Hardware Issues,Hardware Issues_2
+T0382,the network connection keeps timing out. please help me resolve this issue.,Network Connectivity,Network Connectivity_10
+T0491,please help me. the application is not responding.,Software Issues,Software Issues_5
+T0119,i am experiencing a problem. my new university account is not activated. this is affecting my academic work.,Account Access,Account Access_6
+T0010,"hello it support, i forgot my university email password. could you please assist me?",Account Access,Account Access_1
+T0082,i need to reset my login credentials. please help me resolve this issue.,Account Access,Account Access_5
+T0588,"hello it support, the programming software freezes during use. i noticed this problem today.",Software Issues,Software Issues_10
+T0240,i am experiencing a problem. the internet connection is very slow. could you please assist me?,Network Connectivity,Network Connectivity_2
+T0291,please help me. the university vpn is not connecting.,Network Connectivity,Network Connectivity_5
+T0718,i am experiencing a problem. the computer keeps overheating. i noticed this problem today.,Hardware Issues,Hardware Issues_6
+T0450,"hello it support, visual studio code is not opening. could you please assist me?",Software Issues,Software Issues_3
+T0228,"hello it support, the internet connection is very slow. i noticed this problem today.",Network Connectivity,Network Connectivity_2
+T0951,please help me. my online course page is unavailable.,LMS Issues,LMS Issues_8
+T0947,"hello it support, my online course page is unavailable. please help me resolve this issue.",LMS Issues,LMS Issues_8
+T0502,i cannot update my installed software. please help me resolve this issue.,Software Issues,Software Issues_6
+T0465,my software licence has expired. could you please assist me?,Software Issues,Software Issues_4
+T0363,websites are not loading on campus wi-fi. i noticed this problem today.,Network Connectivity,Network Connectivity_9
+T0469,"hello it support, my software licence has expired. this is affecting my academic work.",Software Issues,Software Issues_4
+T0936,i am experiencing a problem. the lms is not displaying my grades.,LMS Issues,LMS Issues_7
+T0429,"hello it support, i cannot install python. this is affecting my academic work.",Software Issues,Software Issues_2
+T0008,"hello it support, i forgot my university email password. i noticed this problem today.",Account Access,Account Access_1
+T0441,visual studio code is not opening.,Software Issues,Software Issues_3
+T0483,the application is not responding. i noticed this problem today.,Software Issues,Software Issues_5
+T0423,i cannot install python. i noticed this problem today.,Software Issues,Software Issues_2
+T0779,i am experiencing a problem. the projector is not displaying anything. this is affecting my academic work.,Hardware Issues,Hardware Issues_9
+T0950,"hello it support, my online course page is unavailable. could you please assist me?",LMS Issues,LMS Issues_8
+T0335,please help me. the ethernet connection is not working. could you please assist me?,Network Connectivity,Network Connectivity_7
+T0935,please help me. the lms is not displaying my grades. could you please assist me?,LMS Issues,LMS Issues_7
+T0595,please help me. the programming software freezes during use. could you please assist me?,Software Issues,Software Issues_10
+T0582,the programming software freezes during use. please help me resolve this issue.,Software Issues,Software Issues_10
+T0708,"hello it support, the computer keeps overheating. i noticed this problem today.",Hardware Issues,Hardware Issues_6
+T0449,"hello it support, visual studio code is not opening. this is affecting my academic work.",Software Issues,Software Issues_3
+T0454,please help me. visual studio code is not opening. this is affecting my academic work.,Software Issues,Software Issues_3
+T0229,"hello it support, the internet connection is very slow. this is affecting my academic work.",Network Connectivity,Network Connectivity_2
+T0303,the network connection is unavailable. i noticed this problem today.,Network Connectivity,Network Connectivity_6
+T0629,"hello it support, the computer monitor is not working. this is affecting my academic work.",Hardware Issues,Hardware Issues_2
+T0778,i am experiencing a problem. the projector is not displaying anything. i noticed this problem today.,Hardware Issues,Hardware Issues_9
+T0507,"hello it support, i cannot update my installed software. please help me resolve this issue.",Software Issues,Software Issues_6
+T0486,"hello it support, the application is not responding.",Software Issues,Software Issues_5
+T0712,please help me. the computer keeps overheating. please help me resolve this issue.,Hardware Issues,Hardware Issues_6
+T0134,please help me. i cannot access my university mailbox. this is affecting my academic work.,Account Access,Account Access_7
+T0704,the computer keeps overheating. this is affecting my academic work.,Hardware Issues,Hardware Issues_6
+T0312,please help me. the network connection is unavailable. please help me resolve this issue.,Network Connectivity,Network Connectivity_6
+T0630,"hello it support, the computer monitor is not working. could you please assist me?",Hardware Issues,Hardware Issues_2
+T0001,i forgot my university email password.,Account Access,Account Access_1
+T0317,i am experiencing a problem. the network connection is unavailable. please help me resolve this issue.,Network Connectivity,Network Connectivity_6
+T0707,"hello it support, the computer keeps overheating. please help me resolve this issue.",Hardware Issues,Hardware Issues_6
+T0873,please help me. the lms does not show my enrolled module. i noticed this problem today.,LMS Issues,LMS Issues_4
+T0478,i am experiencing a problem. my software licence has expired. i noticed this problem today.,Software Issues,Software Issues_4
+T0126,"hello it support, i cannot access my university mailbox.",Account Access,Account Access_7
+T0395,please help me. the network connection keeps timing out. could you please assist me?,Network Connectivity,Network Connectivity_10
+T0421,i cannot install python.,Software Issues,Software Issues_2
+T0091,please help me. i need to reset my login credentials.,Account Access,Account Access_5
+T0940,i am experiencing a problem. the lms is not displaying my grades. could you please assist me?,LMS Issues,LMS Issues_7
+T0292,please help me. the university vpn is not connecting. please help me resolve this issue.,Network Connectivity,Network Connectivity_5
+T0132,please help me. i cannot access my university mailbox. please help me resolve this issue.,Account Access,Account Access_7
+T0301,the network connection is unavailable.,Network Connectivity,Network Connectivity_6
+T0425,i cannot install python. could you please assist me?,Software Issues,Software Issues_2
+T0327,"hello it support, the ethernet connection is not working. please help me resolve this issue.",Network Connectivity,Network Connectivity_7
+T0424,i cannot install python. this is affecting my academic work.,Software Issues,Software Issues_2
+T0581,the programming software freezes during use.,Software Issues,Software Issues_10
+T0136,i am experiencing a problem. i cannot access my university mailbox.,Account Access,Account Access_7
+T0451,please help me. visual studio code is not opening.,Software Issues,Software Issues_3
+T0029,"hello it support, my university account is locked. this is affecting my academic work.",Account Access,Account Access_2
+T0774,please help me. the projector is not displaying anything. this is affecting my academic work.,Hardware Issues,Hardware Issues_9
+T0389,"hello it support, the network connection keeps timing out. this is affecting my academic work.",Network Connectivity,Network Connectivity_10
+T0706,"hello it support, the computer keeps overheating.",Hardware Issues,Hardware Issues_6
+T0007,"hello it support, i forgot my university email password. please help me resolve this issue.",Account Access,Account Access_1
+T0746,"hello it support, my usb port is not detecting devices.",Hardware Issues,Hardware Issues_8
+T0479,i am experiencing a problem. my software licence has expired. this is affecting my academic work.,Software Issues,Software Issues_4
+T0814,please help me. i cannot upload my assignment to the lms. this is affecting my academic work.,LMS Issues,LMS Issues_1
+T0239,i am experiencing a problem. the internet connection is very slow. this is affecting my academic work.,Network Connectivity,Network Connectivity_2
+T0235,please help me. the internet connection is very slow. could you please assist me?,Network Connectivity,Network Connectivity_2
+T0221,the internet connection is very slow.,Network Connectivity,Network Connectivity_2
+T0924,the lms is not displaying my grades. this is affecting my academic work.,LMS Issues,LMS Issues_7
+T0501,i cannot update my installed software.,Software Issues,Software Issues_6
+T0133,please help me. i cannot access my university mailbox. i noticed this problem today.,Account Access,Account Access_7
+T0775,please help me. the projector is not displaying anything. could you please assist me?,Hardware Issues,Hardware Issues_9
+T0042,i cannot sign in to my student portal. please help me resolve this issue.,Account Access,Account Access_3
+T0697,i am experiencing a problem. my laptop battery is not charging. please help me resolve this issue.,Hardware Issues,Hardware Issues_5
+T0109,"hello it support, my new university account is not activated. this is affecting my academic work.",Account Access,Account Access_6
+T0589,"hello it support, the programming software freezes during use. this is affecting my academic work.",Software Issues,Software Issues_10
+T0057,i am experiencing a problem. i cannot sign in to my student portal. please help me resolve this issue.,Account Access,Account Access_3
+T0443,visual studio code is not opening. i noticed this problem today.,Software Issues,Software Issues_3
+T0758,i am experiencing a problem. my usb port is not detecting devices. i noticed this problem today.,Hardware Issues,Hardware Issues_8
+T0025,my university account is locked. could you please assist me?,Account Access,Account Access_2
+T0468,"hello it support, my software licence has expired. i noticed this problem today.",Software Issues,Software Issues_4
+T0695,please help me. my laptop battery is not charging. could you please assist me?,Hardware Issues,Hardware Issues_5
+T0927,"hello it support, the lms is not displaying my grades. please help me resolve this issue.",LMS Issues,LMS Issues_7
+T0339,i am experiencing a problem. the ethernet connection is not working. this is affecting my academic work.,Network Connectivity,Network Connectivity_7
+T0052,please help me. i cannot sign in to my student portal. please help me resolve this issue.,Account Access,Account Access_3
+T0508,"hello it support, i cannot update my installed software. i noticed this problem today.",Software Issues,Software Issues_6
+T0517,i am experiencing a problem. i cannot update my installed software. please help me resolve this issue.,Software Issues,Software Issues_6
+T0921,the lms is not displaying my grades.,LMS Issues,LMS Issues_7
+T0818,i am experiencing a problem. i cannot upload my assignment to the lms. i noticed this problem today.,LMS Issues,LMS Issues_1
+T0711,please help me. the computer keeps overheating.,Hardware Issues,Hardware Issues_6
+T0683,my laptop battery is not charging. i noticed this problem today.,Hardware Issues,Hardware Issues_5
+T0833,please help me. lecture materials are missing from the lms. i noticed this problem today.,LMS Issues,LMS Issues_2
+T0519,i am experiencing a problem. i cannot update my installed software. this is affecting my academic work.,Software Issues,Software Issues_6
+T0448,"hello it support, visual studio code is not opening. i noticed this problem today.",Software Issues,Software Issues_3
+T0019,i am experiencing a problem. i forgot my university email password. this is affecting my academic work.,Account Access,Account Access_1
+T0716,i am experiencing a problem. the computer keeps overheating.,Hardware Issues,Hardware Issues_6
+T0484,the application is not responding. this is affecting my academic work.,Software Issues,Software Issues_5
+T0434,please help me. i cannot install python. this is affecting my academic work.,Software Issues,Software Issues_2
+T0368,"hello it support, websites are not loading on campus wi-fi. i noticed this problem today.",Network Connectivity,Network Connectivity_9
+T0084,i need to reset my login credentials. this is affecting my academic work.,Account Access,Account Access_5
+T0639,i am experiencing a problem. the computer monitor is not working. this is affecting my academic work.,Hardware Issues,Hardware Issues_2
+T0286,"hello it support, the university vpn is not connecting.",Network Connectivity,Network Connectivity_5
+T0361,websites are not loading on campus wi-fi.,Network Connectivity,Network Connectivity_9
+T0457,i am experiencing a problem. visual studio code is not opening. please help me resolve this issue.,Software Issues,Software Issues_3
+T0013,please help me. i forgot my university email password. i noticed this problem today.,Account Access,Account Access_1
+T0369,"hello it support, websites are not loading on campus wi-fi. this is affecting my academic work.",Network Connectivity,Network Connectivity_9
+T0224,the internet connection is very slow. this is affecting my academic work.,Network Connectivity,Network Connectivity_2
+T0971,please help me. the quiz submission button is not working.,LMS Issues,LMS Issues_9
+T0583,the programming software freezes during use. i noticed this problem today.,Software Issues,Software Issues_10
+T0634,please help me. the computer monitor is not working. this is affecting my academic work.,Hardware Issues,Hardware Issues_2
+T0666,"hello it support, the printer is not printing documents.",Hardware Issues,Hardware Issues_4
+T0674,please help me. the printer is not printing documents. this is affecting my academic work.,Hardware Issues,Hardware Issues_4
+T0586,"hello it support, the programming software freezes during use.",Software Issues,Software Issues_10
+T0874,please help me. the lms does not show my enrolled module. this is affecting my academic work.,LMS Issues,LMS Issues_4
+T0394,please help me. the network connection keeps timing out. this is affecting my academic work.,Network Connectivity,Network Connectivity_10
+T0635,please help me. the computer monitor is not working. could you please assist me?,Hardware Issues,Hardware Issues_2
+T0670,"hello it support, the printer is not printing documents. could you please assist me?",Hardware Issues,Hardware Issues_4
+T0376,i am experiencing a problem. websites are not loading on campus wi-fi.,Network Connectivity,Network Connectivity_9
+T0114,please help me. my new university account is not activated. this is affecting my academic work.,Account Access,Account Access_6
+T0599,i am experiencing a problem. the programming software freezes during use. this is affecting my academic work.,Software Issues,Software Issues_10
+T0962,the quiz submission button is not working. please help me resolve this issue.,LMS Issues,LMS Issues_9
+T0391,please help me. the network connection keeps timing out.,Network Connectivity,Network Connectivity_10
+T0105,my new university account is not activated. could you please assist me?,Account Access,Account Access_6
+T0115,please help me. my new university account is not activated. could you please assist me?,Account Access,Account Access_6
+T0458,i am experiencing a problem. visual studio code is not opening. i noticed this problem today.,Software Issues,Software Issues_3
+T0093,please help me. i need to reset my login credentials. i noticed this problem today.,Account Access,Account Access_5
+T0931,please help me. the lms is not displaying my grades.,LMS Issues,LMS Issues_7
+T0090,"hello it support, i need to reset my login credentials. could you please assist me?",Account Access,Account Access_5
+T0337,i am experiencing a problem. the ethernet connection is not working. please help me resolve this issue.,Network Connectivity,Network Connectivity_7
+T0922,the lms is not displaying my grades. please help me resolve this issue.,LMS Issues,LMS Issues_7
+T0934,please help me. the lms is not displaying my grades. this is affecting my academic work.,LMS Issues,LMS Issues_7
+T0594,please help me. the programming software freezes during use. this is affecting my academic work.,Software Issues,Software Issues_10
+T0095,please help me. i need to reset my login credentials. could you please assist me?,Account Access,Account Access_5
+T0012,please help me. i forgot my university email password. please help me resolve this issue.,Account Access,Account Access_1
+T0397,i am experiencing a problem. the network connection keeps timing out. please help me resolve this issue.,Network Connectivity,Network Connectivity_10
+T0044,i cannot sign in to my student portal. this is affecting my academic work.,Account Access,Account Access_3
+T0043,i cannot sign in to my student portal. i noticed this problem today.,Account Access,Account Access_3
+T0330,"hello it support, the ethernet connection is not working. could you please assist me?",Network Connectivity,Network Connectivity_7
+T0498,i am experiencing a problem. the application is not responding. i noticed this problem today.,Software Issues,Software Issues_5
+T0877,i am experiencing a problem. the lms does not show my enrolled module. please help me resolve this issue.,LMS Issues,LMS Issues_4
+T0598,i am experiencing a problem. the programming software freezes during use. i noticed this problem today.,Software Issues,Software Issues_10
+T0757,i am experiencing a problem. my usb port is not detecting devices. please help me resolve this issue.,Hardware Issues,Hardware Issues_8
+T0101,my new university account is not activated.,Account Access,Account Access_6
+T0427,"hello it support, i cannot install python. please help me resolve this issue.",Software Issues,Software Issues_2
+T0445,visual studio code is not opening. could you please assist me?,Software Issues,Software Issues_3
+T0871,please help me. the lms does not show my enrolled module.,LMS Issues,LMS Issues_4
+T0681,my laptop battery is not charging.,Hardware Issues,Hardware Issues_5
+T0396,i am experiencing a problem. the network connection keeps timing out.,Network Connectivity,Network Connectivity_10
+T0961,the quiz submission button is not working.,LMS Issues,LMS Issues_9
+T0685,my laptop battery is not charging. could you please assist me?,Hardware Issues,Hardware Issues_5
+T0384,the network connection keeps timing out. this is affecting my academic work.,Network Connectivity,Network Connectivity_10
+T0957,i am experiencing a problem. my online course page is unavailable. please help me resolve this issue.,LMS Issues,LMS Issues_8
+T0752,please help me. my usb port is not detecting devices. please help me resolve this issue.,Hardware Issues,Hardware Issues_8
+T0336,i am experiencing a problem. the ethernet connection is not working.,Network Connectivity,Network Connectivity_7
+T0016,i am experiencing a problem. i forgot my university email password.,Account Access,Account Access_1
+T0325,the ethernet connection is not working. could you please assist me?,Network Connectivity,Network Connectivity_7
+T0759,i am experiencing a problem. my usb port is not detecting devices. this is affecting my academic work.,Hardware Issues,Hardware Issues_8
+T0223,the internet connection is very slow. i noticed this problem today.,Network Connectivity,Network Connectivity_2
+T0023,my university account is locked. i noticed this problem today.,Account Access,Account Access_2
+T0667,"hello it support, the printer is not printing documents. please help me resolve this issue.",Hardware Issues,Hardware Issues_4
+T0862,the lms does not show my enrolled module. please help me resolve this issue.,LMS Issues,LMS Issues_4
+T0432,please help me. i cannot install python. please help me resolve this issue.,Software Issues,Software Issues_2
+T0834,please help me. lecture materials are missing from the lms. this is affecting my academic work.,LMS Issues,LMS Issues_2
+T0631,please help me. the computer monitor is not working.,Hardware Issues,Hardware Issues_2
+T0094,please help me. i need to reset my login credentials. this is affecting my academic work.,Account Access,Account Access_5
+T0623,the computer monitor is not working. i noticed this problem today.,Hardware Issues,Hardware Issues_2
+T0285,the university vpn is not connecting. could you please assist me?,Network Connectivity,Network Connectivity_5
+T0435,please help me. i cannot install python. could you please assist me?,Software Issues,Software Issues_2
+T0447,"hello it support, visual studio code is not opening. please help me resolve this issue.",Software Issues,Software Issues_3
+T0237,i am experiencing a problem. the internet connection is very slow. please help me resolve this issue.,Network Connectivity,Network Connectivity_2
+T0488,"hello it support, the application is not responding. i noticed this problem today.",Software Issues,Software Issues_5
+T0118,i am experiencing a problem. my new university account is not activated. i noticed this problem today.,Account Access,Account Access_6
+T0944,my online course page is unavailable. this is affecting my academic work.,LMS Issues,LMS Issues_8
+T0513,please help me. i cannot update my installed software. i noticed this problem today.,Software Issues,Software Issues_6
+T0826,"hello it support, lecture materials are missing from the lms.",LMS Issues,LMS Issues_2
+T0592,please help me. the programming software freezes during use. please help me resolve this issue.,Software Issues,Software Issues_10
+T0127,"hello it support, i cannot access my university mailbox. please help me resolve this issue.",Account Access,Account Access_7
+T0117,i am experiencing a problem. my new university account is not activated. please help me resolve this issue.,Account Access,Account Access_6
+T0474,please help me. my software licence has expired. this is affecting my academic work.,Software Issues,Software Issues_4
+T0694,please help me. my laptop battery is not charging. this is affecting my academic work.,Hardware Issues,Hardware Issues_5
+T0058,i am experiencing a problem. i cannot sign in to my student portal. i noticed this problem today.,Account Access,Account Access_3
+T0864,the lms does not show my enrolled module. this is affecting my academic work.,LMS Issues,LMS Issues_4
+T0370,"hello it support, websites are not loading on campus wi-fi. could you please assist me?",Network Connectivity,Network Connectivity_9
+T0047,"hello it support, i cannot sign in to my student portal. please help me resolve this issue.",Account Access,Account Access_3
+T0835,please help me. lecture materials are missing from the lms. could you please assist me?,LMS Issues,LMS Issues_2
+T0444,visual studio code is not opening. this is affecting my academic work.,Software Issues,Software Issues_3
+T0676,i am experiencing a problem. the printer is not printing documents.,Hardware Issues,Hardware Issues_4
+T0305,the network connection is unavailable. could you please assist me?,Network Connectivity,Network Connectivity_6
+T0967,"hello it support, the quiz submission button is not working. please help me resolve this issue.",LMS Issues,LMS Issues_9
+T0125,i cannot access my university mailbox. could you please assist me?,Account Access,Account Access_7
+T0051,please help me. i cannot sign in to my student portal.,Account Access,Account Access_3
+T0928,"hello it support, the lms is not displaying my grades. i noticed this problem today.",LMS Issues,LMS Issues_7
+T0471,please help me. my software licence has expired.,Software Issues,Software Issues_4
+T0400,i am experiencing a problem. the network connection keeps timing out. could you please assist me?,Network Connectivity,Network Connectivity_10
+T0626,"hello it support, the computer monitor is not working.",Hardware Issues,Hardware Issues_2
+T0321,the ethernet connection is not working.,Network Connectivity,Network Connectivity_7
+T0020,i am experiencing a problem. i forgot my university email password. could you please assist me?,Account Access,Account Access_1
+T0810,"hello it support, i cannot upload my assignment to the lms. could you please assist me?",LMS Issues,LMS Issues_1
+T0809,"hello it support, i cannot upload my assignment to the lms. this is affecting my academic work.",LMS Issues,LMS Issues_1
+T0621,the computer monitor is not working.,Hardware Issues,Hardware Issues_2
+T0039,i am experiencing a problem. my university account is locked. this is affecting my academic work.,Account Access,Account Access_2
+T0829,"hello it support, lecture materials are missing from the lms. this is affecting my academic work.",LMS Issues,LMS Issues_2
+T0668,"hello it support, the printer is not printing documents. i noticed this problem today.",Hardware Issues,Hardware Issues_4
+T0755,please help me. my usb port is not detecting devices. could you please assist me?,Hardware Issues,Hardware Issues_8
+T0288,"hello it support, the university vpn is not connecting. i noticed this problem today.",Network Connectivity,Network Connectivity_5
+T0744,my usb port is not detecting devices. this is affecting my academic work.,Hardware Issues,Hardware Issues_8
+T0018,i am experiencing a problem. i forgot my university email password. i noticed this problem today.,Account Access,Account Access_1
+T0128,"hello it support, i cannot access my university mailbox. i noticed this problem today.",Account Access,Account Access_7
+T0323,the ethernet connection is not working. i noticed this problem today.,Network Connectivity,Network Connectivity_7
+T0965,the quiz submission button is not working. could you please assist me?,LMS Issues,LMS Issues_9
+T0116,i am experiencing a problem. my new university account is not activated.,Account Access,Account Access_6
+T0302,the network connection is unavailable. please help me resolve this issue.,Network Connectivity,Network Connectivity_6
+T0760,i am experiencing a problem. my usb port is not detecting devices. could you please assist me?,Hardware Issues,Hardware Issues_8
+T0713,please help me. the computer keeps overheating. i noticed this problem today.,Hardware Issues,Hardware Issues_6
+T0686,"hello it support, my laptop battery is not charging.",Hardware Issues,Hardware Issues_5
+T0980,i am experiencing a problem. the quiz submission button is not working. could you please assist me?,LMS Issues,LMS Issues_9
+T0518,i am experiencing a problem. i cannot update my installed software. i noticed this problem today.,Software Issues,Software Issues_6
+T0046,"hello it support, i cannot sign in to my student portal.",Account Access,Account Access_3
+T0017,i am experiencing a problem. i forgot my university email password. please help me resolve this issue.,Account Access,Account Access_1
+T0512,please help me. i cannot update my installed software. please help me resolve this issue.,Software Issues,Software Issues_6
+T0049,"hello it support, i cannot sign in to my student portal. this is affecting my academic work.",Account Access,Account Access_3
+T0972,please help me. the quiz submission button is not working. please help me resolve this issue.,LMS Issues,LMS Issues_9
+T0941,my online course page is unavailable.,LMS Issues,LMS Issues_8
+T0516,i am experiencing a problem. i cannot update my installed software.,Software Issues,Software Issues_6
+T0953,please help me. my online course page is unavailable. i noticed this problem today.,LMS Issues,LMS Issues_8
+T0481,the application is not responding.,Software Issues,Software Issues_5
+T0284,the university vpn is not connecting. this is affecting my academic work.,Network Connectivity,Network Connectivity_5
+T0719,i am experiencing a problem. the computer keeps overheating. this is affecting my academic work.,Hardware Issues,Hardware Issues_6
+T0878,i am experiencing a problem. the lms does not show my enrolled module. i noticed this problem today.,LMS Issues,LMS Issues_4
+T0226,"hello it support, the internet connection is very slow.",Network Connectivity,Network Connectivity_2
+T0027,"hello it support, my university account is locked. please help me resolve this issue.",Account Access,Account Access_2
+T0955,please help me. my online course page is unavailable. could you please assist me?,LMS Issues,LMS Issues_8
+T0438,i am experiencing a problem. i cannot install python. i noticed this problem today.,Software Issues,Software Issues_2
+T0952,please help me. my online course page is unavailable. please help me resolve this issue.,LMS Issues,LMS Issues_8
+T0365,websites are not loading on campus wi-fi. could you please assist me?,Network Connectivity,Network Connectivity_9
+T0230,"hello it support, the internet connection is very slow. could you please assist me?",Network Connectivity,Network Connectivity_2
+T0038,i am experiencing a problem. my university account is locked. i noticed this problem today.,Account Access,Account Access_2
+T0966,"hello it support, the quiz submission button is not working.",LMS Issues,LMS Issues_9
+T0375,please help me. websites are not loading on campus wi-fi. could you please assist me?,Network Connectivity,Network Connectivity_9
+T0470,"hello it support, my software licence has expired. could you please assist me?",Software Issues,Software Issues_4
+T0968,"hello it support, the quiz submission button is not working. i noticed this problem today.",LMS Issues,LMS Issues_9
+T0705,the computer keeps overheating. could you please assist me?,Hardware Issues,Hardware Issues_6
+T0865,the lms does not show my enrolled module. could you please assist me?,LMS Issues,LMS Issues_4
+T0504,i cannot update my installed software. this is affecting my academic work.,Software Issues,Software Issues_6
+T0970,"hello it support, the quiz submission button is not working. could you please assist me?",LMS Issues,LMS Issues_9
+T0831,please help me. lecture materials are missing from the lms.,LMS Issues,LMS Issues_2
+T0969,"hello it support, the quiz submission button is not working. this is affecting my academic work.",LMS Issues,LMS Issues_9
+T0802,i cannot upload my assignment to the lms. please help me resolve this issue.,LMS Issues,LMS Issues_1
+T0756,i am experiencing a problem. my usb port is not detecting devices.,Hardware Issues,Hardware Issues_8
+T0112,please help me. my new university account is not activated. please help me resolve this issue.,Account Access,Account Access_6
+T0227,"hello it support, the internet connection is very slow. please help me resolve this issue.",Network Connectivity,Network Connectivity_2
+T0689,"hello it support, my laptop battery is not charging. this is affecting my academic work.",Hardware Issues,Hardware Issues_5
+T0104,my new university account is not activated. this is affecting my academic work.,Account Access,Account Access_6
+T0422,i cannot install python. please help me resolve this issue.,Software Issues,Software Issues_2
+T0751,please help me. my usb port is not detecting devices.,Hardware Issues,Hardware Issues_8
+T0587,"hello it support, the programming software freezes during use. please help me resolve this issue.",Software Issues,Software Issues_10
+T0673,please help me. the printer is not printing documents. i noticed this problem today.,Hardware Issues,Hardware Issues_4
+T0120,i am experiencing a problem. my new university account is not activated. could you please assist me?,Account Access,Account Access_6
+T0054,please help me. i cannot sign in to my student portal. this is affecting my academic work.,Account Access,Account Access_3
+T0946,"hello it support, my online course page is unavailable.",LMS Issues,LMS Issues_8
+T0763,the projector is not displaying anything. i noticed this problem today.,Hardware Issues,Hardware Issues_9
+T0009,"hello it support, i forgot my university email password. this is affecting my academic work.",Account Access,Account Access_1
+T0808,"hello it support, i cannot upload my assignment to the lms. i noticed this problem today.",LMS Issues,LMS Issues_1
+T0037,i am experiencing a problem. my university account is locked. please help me resolve this issue.,Account Access,Account Access_2
+T0453,please help me. visual studio code is not opening. i noticed this problem today.,Software Issues,Software Issues_3
+T0304,the network connection is unavailable. this is affecting my academic work.,Network Connectivity,Network Connectivity_6
+T0747,"hello it support, my usb port is not detecting devices. please help me resolve this issue.",Hardware Issues,Hardware Issues_8
+T0624,the computer monitor is not working. this is affecting my academic work.,Hardware Issues,Hardware Issues_2
+T0298,i am experiencing a problem. the university vpn is not connecting. i noticed this problem today.,Network Connectivity,Network Connectivity_5
+T0489,"hello it support, the application is not responding. this is affecting my academic work.",Software Issues,Software Issues_5
+T0932,please help me. the lms is not displaying my grades. please help me resolve this issue.,LMS Issues,LMS Issues_7
+T0464,my software licence has expired. this is affecting my academic work.,Software Issues,Software Issues_4
+T0326,"hello it support, the ethernet connection is not working.",Network Connectivity,Network Connectivity_7
+T0124,i cannot access my university mailbox. this is affecting my academic work.,Account Access,Account Access_7
+T0959,i am experiencing a problem. my online course page is unavailable. this is affecting my academic work.,LMS Issues,LMS Issues_8
+T0294,please help me. the university vpn is not connecting. this is affecting my academic work.,Network Connectivity,Network Connectivity_5
+T0123,i cannot access my university mailbox. i noticed this problem today.,Account Access,Account Access_7
+T0439,i am experiencing a problem. i cannot install python. this is affecting my academic work.,Software Issues,Software Issues_2
+T0933,please help me. the lms is not displaying my grades. i noticed this problem today.,LMS Issues,LMS Issues_7
+T0766,"hello it support, the projector is not displaying anything.",Hardware Issues,Hardware Issues_9
+T0836,i am experiencing a problem. lecture materials are missing from the lms.,LMS Issues,LMS Issues_2
+T0130,"hello it support, i cannot access my university mailbox. could you please assist me?",Account Access,Account Access_7
+T0638,i am experiencing a problem. the computer monitor is not working. i noticed this problem today.,Hardware Issues,Hardware Issues_2
+T0771,please help me. the projector is not displaying anything.,Hardware Issues,Hardware Issues_9
+T0753,please help me. my usb port is not detecting devices. i noticed this problem today.,Hardware Issues,Hardware Issues_8
+T0807,"hello it support, i cannot upload my assignment to the lms. please help me resolve this issue.",LMS Issues,LMS Issues_1
+T0625,the computer monitor is not working. could you please assist me?,Hardware Issues,Hardware Issues_2
+T0875,please help me. the lms does not show my enrolled module. could you please assist me?,LMS Issues,LMS Issues_4
+T0761,the projector is not displaying anything.,Hardware Issues,Hardware Issues_9
+T0387,"hello it support, the network connection keeps timing out. please help me resolve this issue.",Network Connectivity,Network Connectivity_10
+T0973,please help me. the quiz submission button is not working. i noticed this problem today.,LMS Issues,LMS Issues_9
+T0510,"hello it support, i cannot update my installed software. could you please assist me?",Software Issues,Software Issues_6
+T0820,i am experiencing a problem. i cannot upload my assignment to the lms. could you please assist me?,LMS Issues,LMS Issues_1
+T0442,visual studio code is not opening. please help me resolve this issue.,Software Issues,Software Issues_3
+T0497,i am experiencing a problem. the application is not responding. please help me resolve this issue.,Software Issues,Software Issues_5
+T0113,please help me. my new university account is not activated. i noticed this problem today.,Account Access,Account Access_6
+T0692,please help me. my laptop battery is not charging. please help me resolve this issue.,Hardware Issues,Hardware Issues_5
+T0233,please help me. the internet connection is very slow. i noticed this problem today.,Network Connectivity,Network Connectivity_2
+T0870,"hello it support, the lms does not show my enrolled module. could you please assist me?",LMS Issues,LMS Issues_4
+T0672,please help me. the printer is not printing documents. please help me resolve this issue.,Hardware Issues,Hardware Issues_4
+T0374,please help me. websites are not loading on campus wi-fi. this is affecting my academic work.,Network Connectivity,Network Connectivity_9
+T0234,please help me. the internet connection is very slow. this is affecting my academic work.,Network Connectivity,Network Connectivity_2
+T0677,i am experiencing a problem. the printer is not printing documents. please help me resolve this issue.,Hardware Issues,Hardware Issues_4
+T0318,i am experiencing a problem. the network connection is unavailable. i noticed this problem today.,Network Connectivity,Network Connectivity_6
+T0710,"hello it support, the computer keeps overheating. could you please assist me?",Hardware Issues,Hardware Issues_6
+T0745,my usb port is not detecting devices. could you please assist me?,Hardware Issues,Hardware Issues_8
+T0628,"hello it support, the computer monitor is not working. i noticed this problem today.",Hardware Issues,Hardware Issues_2
+T0633,please help me. the computer monitor is not working. i noticed this problem today.,Hardware Issues,Hardware Issues_2
+T0283,the university vpn is not connecting. i noticed this problem today.,Network Connectivity,Network Connectivity_5
+T0377,i am experiencing a problem. websites are not loading on campus wi-fi. please help me resolve this issue.,Network Connectivity,Network Connectivity_9
+T0385,the network connection keeps timing out. could you please assist me?,Network Connectivity,Network Connectivity_10
+T0225,the internet connection is very slow. could you please assist me?,Network Connectivity,Network Connectivity_2
+T0954,please help me. my online course page is unavailable. this is affecting my academic work.,LMS Issues,LMS Issues_8
+T0815,please help me. i cannot upload my assignment to the lms. could you please assist me?,LMS Issues,LMS Issues_1
+T0473,please help me. my software licence has expired. i noticed this problem today.,Software Issues,Software Issues_4
+T0506,"hello it support, i cannot update my installed software.",Software Issues,Software Issues_6
+T0640,i am experiencing a problem. the computer monitor is not working. could you please assist me?,Hardware Issues,Hardware Issues_2
+T0929,"hello it support, the lms is not displaying my grades. this is affecting my academic work.",LMS Issues,LMS Issues_7
+T0804,i cannot upload my assignment to the lms. this is affecting my academic work.,LMS Issues,LMS Issues_1
+T0958,i am experiencing a problem. my online course page is unavailable. i noticed this problem today.,LMS Issues,LMS Issues_8
+T0086,"hello it support, i need to reset my login credentials.",Account Access,Account Access_5
+T0699,i am experiencing a problem. my laptop battery is not charging. this is affecting my academic work.,Hardware Issues,Hardware Issues_5
+T0036,i am experiencing a problem. my university account is locked.,Account Access,Account Access_2
+T0945,my online course page is unavailable. could you please assist me?,LMS Issues,LMS Issues_8
+T0096,i am experiencing a problem. i need to reset my login credentials.,Account Access,Account Access_5
+T0743,my usb port is not detecting devices. i noticed this problem today.,Hardware Issues,Hardware Issues_8
+T0691,please help me. my laptop battery is not charging.,Hardware Issues,Hardware Issues_5
+T0461,my software licence has expired.,Software Issues,Software Issues_4
+T0393,please help me. the network connection keeps timing out. i noticed this problem today.,Network Connectivity,Network Connectivity_10
+T0398,i am experiencing a problem. the network connection keeps timing out. i noticed this problem today.,Network Connectivity,Network Connectivity_10
+T0767,"hello it support, the projector is not displaying anything. please help me resolve this issue.",Hardware Issues,Hardware Issues_9
+T0005,i forgot my university email password. could you please assist me?,Account Access,Account Access_1
+T0769,"hello it support, the projector is not displaying anything. this is affecting my academic work.",Hardware Issues,Hardware Issues_9
+T0930,"hello it support, the lms is not displaying my grades. could you please assist me?",LMS Issues,LMS Issues_7
+T0684,my laptop battery is not charging. this is affecting my academic work.,Hardware Issues,Hardware Issues_5
+T0099,i am experiencing a problem. i need to reset my login credentials. this is affecting my academic work.,Account Access,Account Access_5
+T0805,i cannot upload my assignment to the lms. could you please assist me?,LMS Issues,LMS Issues_1
+T0503,i cannot update my installed software. i noticed this problem today.,Software Issues,Software Issues_6
+T0048,"hello it support, i cannot sign in to my student portal. i noticed this problem today.",Account Access,Account Access_3
+T0033,please help me. my university account is locked. i noticed this problem today.,Account Access,Account Access_2
+T0780,i am experiencing a problem. the projector is not displaying anything. could you please assist me?,Hardware Issues,Hardware Issues_9
+T0840,i am experiencing a problem. lecture materials are missing from the lms. could you please assist me?,LMS Issues,LMS Issues_2
+T0135,please help me. i cannot access my university mailbox. could you please assist me?,Account Access,Account Access_7
+T0028,"hello it support, my university account is locked. i noticed this problem today.",Account Access,Account Access_2
+T0231,please help me. the internet connection is very slow.,Network Connectivity,Network Connectivity_2
+T0490,"hello it support, the application is not responding. could you please assist me?",Software Issues,Software Issues_5
+T0773,please help me. the projector is not displaying anything. i noticed this problem today.,Hardware Issues,Hardware Issues_9
+T0379,i am experiencing a problem. websites are not loading on campus wi-fi. this is affecting my academic work.,Network Connectivity,Network Connectivity_9
+T0289,"hello it support, the university vpn is not connecting. this is affecting my academic work.",Network Connectivity,Network Connectivity_5
+T0675,please help me. the printer is not printing documents. could you please assist me?,Hardware Issues,Hardware Issues_4
+T0392,please help me. the network connection keeps timing out. please help me resolve this issue.,Network Connectivity,Network Connectivity_10
+T0593,please help me. the programming software freezes during use. i noticed this problem today.,Software Issues,Software Issues_10
+T0499,i am experiencing a problem. the application is not responding. this is affecting my academic work.,Software Issues,Software Issues_5
+T0139,i am experiencing a problem. i cannot access my university mailbox. this is affecting my academic work.,Account Access,Account Access_7
+T0472,please help me. my software licence has expired. please help me resolve this issue.,Software Issues,Software Issues_4
+T0129,"hello it support, i cannot access my university mailbox. this is affecting my academic work.",Account Access,Account Access_7
+T0977,i am experiencing a problem. the quiz submission button is not working. please help me resolve this issue.,LMS Issues,LMS Issues_9
+T0839,i am experiencing a problem. lecture materials are missing from the lms. this is affecting my academic work.,LMS Issues,LMS Issues_2
+T0963,the quiz submission button is not working. i noticed this problem today.,LMS Issues,LMS Issues_9
+T0813,please help me. i cannot upload my assignment to the lms. i noticed this problem today.,LMS Issues,LMS Issues_1
+T0015,please help me. i forgot my university email password. could you please assist me?,Account Access,Account Access_1
+T0041,i cannot sign in to my student portal.,Account Access,Account Access_3
+T0493,please help me. the application is not responding. i noticed this problem today.,Software Issues,Software Issues_5
+T0380,i am experiencing a problem. websites are not loading on campus wi-fi. could you please assist me?,Network Connectivity,Network Connectivity_9
+T0764,the projector is not displaying anything. this is affecting my academic work.,Hardware Issues,Hardware Issues_9
+T0053,please help me. i cannot sign in to my student portal. i noticed this problem today.,Account Access,Account Access_3
+T0879,i am experiencing a problem. the lms does not show my enrolled module. this is affecting my academic work.,LMS Issues,LMS Issues_4
+T0338,i am experiencing a problem. the ethernet connection is not working. i noticed this problem today.,Network Connectivity,Network Connectivity_7
+T0749,"hello it support, my usb port is not detecting devices. this is affecting my academic work.",Hardware Issues,Hardware Issues_8
+T0720,i am experiencing a problem. the computer keeps overheating. could you please assist me?,Hardware Issues,Hardware Issues_6
+T0296,i am experiencing a problem. the university vpn is not connecting.,Network Connectivity,Network Connectivity_5
+T0702,the computer keeps overheating. please help me resolve this issue.,Hardware Issues,Hardware Issues_6
+T0462,my software licence has expired. please help me resolve this issue.,Software Issues,Software Issues_4
+T0456,i am experiencing a problem. visual studio code is not opening.,Software Issues,Software Issues_3
+T0816,i am experiencing a problem. i cannot upload my assignment to the lms.,LMS Issues,LMS Issues_1
+T0863,the lms does not show my enrolled module. i noticed this problem today.,LMS Issues,LMS Issues_4
+T0703,the computer keeps overheating. i noticed this problem today.,Hardware Issues,Hardware Issues_6
+T0477,i am experiencing a problem. my software licence has expired. please help me resolve this issue.,Software Issues,Software Issues_4
+T0822,lecture materials are missing from the lms. please help me resolve this issue.,LMS Issues,LMS Issues_2
+T0772,please help me. the projector is not displaying anything. please help me resolve this issue.,Hardware Issues,Hardware Issues_9
+T0106,"hello it support, my new university account is not activated.",Account Access,Account Access_6
+T0390,"hello it support, the network connection keeps timing out. could you please assist me?",Network Connectivity,Network Connectivity_10
+T0002,i forgot my university email password. please help me resolve this issue.,Account Access,Account Access_1
+T0938,i am experiencing a problem. the lms is not displaying my grades. i noticed this problem today.,LMS Issues,LMS Issues_7
+T0081,i need to reset my login credentials.,Account Access,Account Access_5
+T0035,please help me. my university account is locked. could you please assist me?,Account Access,Account Access_2
+T0776,i am experiencing a problem. the projector is not displaying anything.,Hardware Issues,Hardware Issues_9
+T0509,"hello it support, i cannot update my installed software. this is affecting my academic work.",Software Issues,Software Issues_6
+T0428,"hello it support, i cannot install python. i noticed this problem today.",Software Issues,Software Issues_2
+T0455,please help me. visual studio code is not opening. could you please assist me?,Software Issues,Software Issues_3
+T0367,"hello it support, websites are not loading on campus wi-fi. please help me resolve this issue.",Network Connectivity,Network Connectivity_9
+T0092,please help me. i need to reset my login credentials. please help me resolve this issue.,Account Access,Account Access_5
+T0340,i am experiencing a problem. the ethernet connection is not working. could you please assist me?,Network Connectivity,Network Connectivity_7
+T0777,i am experiencing a problem. the projector is not displaying anything. please help me resolve this issue.,Hardware Issues,Hardware Issues_9
+T0014,please help me. i forgot my university email password. this is affecting my academic work.,Account Access,Account Access_1
+T0316,i am experiencing a problem. the network connection is unavailable.,Network Connectivity,Network Connectivity_6
+T0388,"hello it support, the network connection keeps timing out. i noticed this problem today.",Network Connectivity,Network Connectivity_10
+T0819,i am experiencing a problem. i cannot upload my assignment to the lms. this is affecting my academic work.,LMS Issues,LMS Issues_1
+T0485,the application is not responding. could you please assist me?,Software Issues,Software Issues_5
+T0505,i cannot update my installed software. could you please assist me?,Software Issues,Software Issues_6
+T0832,please help me. lecture materials are missing from the lms. please help me resolve this issue.,LMS Issues,LMS Issues_2
+T0876,i am experiencing a problem. the lms does not show my enrolled module.,LMS Issues,LMS Issues_4
+T0687,"hello it support, my laptop battery is not charging. please help me resolve this issue.",Hardware Issues,Hardware Issues_5
+T0700,i am experiencing a problem. my laptop battery is not charging. could you please assist me?,Hardware Issues,Hardware Issues_5
+T0476,i am experiencing a problem. my software licence has expired.,Software Issues,Software Issues_4
+T0682,my laptop battery is not charging. please help me resolve this issue.,Hardware Issues,Hardware Issues_5
+T0511,please help me. i cannot update my installed software.,Software Issues,Software Issues_6
+T0059,i am experiencing a problem. i cannot sign in to my student portal. this is affecting my academic work.,Account Access,Account Access_3
+T0475,please help me. my software licence has expired. could you please assist me?,Software Issues,Software Issues_4
+T0748,"hello it support, my usb port is not detecting devices. i noticed this problem today.",Hardware Issues,Hardware Issues_8
+T0022,my university account is locked. please help me resolve this issue.,Account Access,Account Access_2
+T0314,please help me. the network connection is unavailable. this is affecting my academic work.,Network Connectivity,Network Connectivity_6
+T0460,i am experiencing a problem. visual studio code is not opening. could you please assist me?,Software Issues,Software Issues_3
+T0956,i am experiencing a problem. my online course page is unavailable.,LMS Issues,LMS Issues_8
+T0386,"hello it support, the network connection keeps timing out.",Network Connectivity,Network Connectivity_10
+T0806,"hello it support, i cannot upload my assignment to the lms.",LMS Issues,LMS Issues_1
+T0492,please help me. the application is not responding. please help me resolve this issue.,Software Issues,Software Issues_5
+T0770,"hello it support, the projector is not displaying anything. could you please assist me?",Hardware Issues,Hardware Issues_9
+T0309,"hello it support, the network connection is unavailable. this is affecting my academic work.",Network Connectivity,Network Connectivity_6
+T0662,the printer is not printing documents. please help me resolve this issue.,Hardware Issues,Hardware Issues_4
+T0131,please help me. i cannot access my university mailbox.,Account Access,Account Access_7
+T0664,the printer is not printing documents. this is affecting my academic work.,Hardware Issues,Hardware Issues_4
+T0872,please help me. the lms does not show my enrolled module. please help me resolve this issue.,LMS Issues,LMS Issues_4
+T0100,i am experiencing a problem. i need to reset my login credentials. could you please assist me?,Account Access,Account Access_5
+T0373,please help me. websites are not loading on campus wi-fi. i noticed this problem today.,Network Connectivity,Network Connectivity_9
+T0088,"hello it support, i need to reset my login credentials. i noticed this problem today.",Account Access,Account Access_5
+T0459,i am experiencing a problem. visual studio code is not opening. this is affecting my academic work.,Software Issues,Software Issues_3
+T0331,please help me. the ethernet connection is not working.,Network Connectivity,Network Connectivity_7
+T0467,"hello it support, my software licence has expired. please help me resolve this issue.",Software Issues,Software Issues_4
+T0122,i cannot access my university mailbox. please help me resolve this issue.,Account Access,Account Access_7
+T0021,my university account is locked.,Account Access,Account Access_2
+T0701,the computer keeps overheating.,Hardware Issues,Hardware Issues_6
+T0107,"hello it support, my new university account is not activated. please help me resolve this issue.",Account Access,Account Access_6
+T0861,the lms does not show my enrolled module.,LMS Issues,LMS Issues_4
+T0436,i am experiencing a problem. i cannot install python.,Software Issues,Software Issues_2
+T0103,my new university account is not activated. i noticed this problem today.,Account Access,Account Access_6

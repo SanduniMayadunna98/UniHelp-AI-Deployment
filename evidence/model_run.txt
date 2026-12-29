@@ -1,0 +1,232 @@
+{
+  "training_records": 775,
+  "selected_algorithm": "Complement Naive Bayes",
+  "cv": [
+    {
+      "algorithm": "Logistic Regression",
+      "cv_accuracy": 0.9774274099883856,
+      "cv_macro_f1": 0.9687916406956077
+    },
+    {
+      "algorithm": "Linear SVM",
+      "cv_accuracy": 0.9769396051103367,
+      "cv_macro_f1": 0.9683725831865194
+    },
+    {
+      "algorithm": "Complement Naive Bayes",
+      "cv_accuracy": 0.9758420441347269,
+      "cv_macro_f1": 0.973606958572903
+    }
+  ],
+  "baseline_validation": {
+    "accuracy": 0.7,
+    "macro_precision": 0.8,
+    "macro_recall": 0.7,
+    "macro_f1": 0.7,
+    "n": 200,
+    "labels": [
+      "Account Access",
+      "Hardware Issues",
+      "LMS Issues",
+      "Network Connectivity",
+      "Software Issues"
+    ],
+    "confusion_matrix": [
+      [
+        20,
+        0,
+        0,
+        0,
+        20
+      ],
+      [
+        0,
+        40,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        40,
+        0,
+        0
+      ],
+      [
+        0,
+        20,
+        0,
+        20,
+        0
+      ],
+      [
+        0,
+        20,
+        0,
+        0,
+        20
+      ]
+    ]
+  },
+  "candidate": {
+    "validation": {
+      "accuracy": 0.8,
+      "macro_precision": 0.833333333333,
+      "macro_recall": 0.8,
+      "macro_f1": 0.793333333333,
+      "n": 200,
+      "labels": [
+        "Account Access",
+        "Hardware Issues",
+        "LMS Issues",
+        "Network Connectivity",
+        "Software Issues"
+      ],
+      "confusion_matrix": [
+        [
+          40,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20,
+          20
+        ]
+      ]
+    },
+    "release_benchmark": {
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "n": 50,
+      "labels": [
+        "Account Access",
+        "Hardware Issues",
+        "LMS Issues",
+        "Network Connectivity",
+        "Software Issues"
+      ],
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    "held_out_test": {
+      "accuracy": 0.9,
+      "macro_precision": 0.933333333333,
+      "macro_recall": 0.9,
+      "macro_f1": 0.893333333333,
+      "n": 200,
+      "labels": [
+        "Account Access",
+        "Hardware Issues",
+        "LMS Issues",
+        "Network Connectivity",
+        "Software Issues"
+      ],
+      "confusion_matrix": [
+        [
+          40,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          20,
+          0,
+          0,
+          0,
+          20
+        ]
+      ]
+    }
+  },
+  "artifact_sha256": "aec268ea706ae210906faa02ed23caac71dcb201dd44a5293b00329104c4f052",
+  "baseline_gate": false,
+  "benchmark_gate": true,
+  "held_out_gate": true,
+  "release_eligible": true
+}

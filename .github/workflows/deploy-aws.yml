@@ -1,0 +1,35 @@
+name: Deploy approved AWS model package (not executed)
+on:
+  workflow_dispatch:
+    inputs:
+      package_arn:
+        description: Approved SageMaker Model Package ARN
+        required: true
+      endpoint:
+        description: Endpoint name
+        required: true
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  deploy:
+    environment: aws-release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-cloud.txt
+      - run: python -m unittest discover -s tests -v
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Verify approval, deploy and smoke test
+        env:
+          PACKAGE: ${{ inputs.package_arn }}
+          ENDPOINT: ${{ inputs.endpoint }}
+          ROLE: ${{ vars.SAGEMAKER_EXECUTION_ROLE_ARN }}
+          REGION: ${{ vars.AWS_REGION }}
+        run: python cloud/deploy.py --package "$PACKAGE" --endpoint "$ENDPOINT" --role "$ROLE" --region "$REGION"

@@ -1,0 +1,176 @@
+ticket_id,description,category,template_group
+A0001,authentication fails when i sign in,Account Access,augmentation_Account Access_0
+A0002,my username is not recognized,Account Access,augmentation_Account Access_1
+A0003,i am unable to recover my password,Account Access,augmentation_Account Access_2
+A0004,the account activation email never arrived,Account Access,augmentation_Account Access_3
+A0005,my login credentials are rejected,Account Access,augmentation_Account Access_4
+A0006,i cannot complete two factor authentication,Account Access,augmentation_Account Access_5
+A0007,my university email login is failing,Account Access,augmentation_Account Access_6
+A0008,the password recovery process is unsuccessful,Account Access,augmentation_Account Access_7
+A0009,my user profile has been suspended,Account Access,augmentation_Account Access_8
+A0010,i need assistance unlocking my account,Account Access,augmentation_Account Access_9
+A0011,the verification code is not arriving,Account Access,augmentation_Account Access_10
+A0012,my microsoft 365 account cannot authenticate,Account Access,augmentation_Account Access_11
+A0013,the single sign on service rejects my credentials,Account Access,augmentation_Account Access_12
+A0014,my password has expired,Account Access,augmentation_Account Access_13
+A0015,i cannot authenticate my student identity,Account Access,augmentation_Account Access_14
+A0016,access to my personal profile has been denied,Account Access,augmentation_Account Access_15
+A0017,my login session expires immediately,Account Access,augmentation_Account Access_16
+A0018,the authentication server rejects my username,Account Access,augmentation_Account Access_17
+A0019,i have lost access to my email account,Account Access,augmentation_Account Access_18
+A0020,my user account requires reactivation,Account Access,augmentation_Account Access_19
+A0021,the sign in page rejects my password,Account Access,augmentation_Account Access_20
+A0022,my security verification process fails,Account Access,augmentation_Account Access_21
+A0023,i cannot change my account password,Account Access,augmentation_Account Access_22
+A0024,my identity verification is unsuccessful,Account Access,augmentation_Account Access_23
+A0025,the account recovery email is missing,Account Access,augmentation_Account Access_24
+A0026,my user credentials are invalid,Account Access,augmentation_Account Access_25
+A0027,the login page returns an authentication error,Account Access,augmentation_Account Access_26
+A0028,my password recovery code does not work,Account Access,augmentation_Account Access_27
+A0029,i am locked out of my email service,Account Access,augmentation_Account Access_28
+A0030,my account permissions have been removed,Account Access,augmentation_Account Access_29
+A0031,the authentication service denies my access,Account Access,augmentation_Account Access_30
+A0032,i need to recover my institutional account,Account Access,augmentation_Account Access_31
+A0033,my login details are no longer accepted,Account Access,augmentation_Account Access_32
+A0034,the verification link is no longer valid,Account Access,augmentation_Account Access_33
+A0035,i cannot complete the account registration,Account Access,augmentation_Account Access_34
+A0036,the wifi connection drops repeatedly,Network Connectivity,augmentation_Network Connectivity_0
+A0037,my device cannot find the wireless hotspot,Network Connectivity,augmentation_Network Connectivity_1
+A0038,internet speed is extremely poor,Network Connectivity,augmentation_Network Connectivity_2
+A0039,the router connection is unstable,Network Connectivity,augmentation_Network Connectivity_3
+A0040,i cannot establish a network connection,Network Connectivity,augmentation_Network Connectivity_4
+A0041,my device reports a dns error,Network Connectivity,augmentation_Network Connectivity_5
+A0042,there is no internet access in the laboratory,Network Connectivity,augmentation_Network Connectivity_6
+A0043,the vpn tunnel disconnects frequently,Network Connectivity,augmentation_Network Connectivity_7
+A0044,the campus access point is unreachable,Network Connectivity,augmentation_Network Connectivity_8
+A0045,my network adapter reports limited connectivity,Network Connectivity,augmentation_Network Connectivity_9
+A0046,the ethernet cable connection is unstable,Network Connectivity,augmentation_Network Connectivity_10
+A0047,i experience frequent network packet loss,Network Connectivity,augmentation_Network Connectivity_11
+A0048,the wireless connection has high latency,Network Connectivity,augmentation_Network Connectivity_12
+A0049,the campus internet service is interrupted,Network Connectivity,augmentation_Network Connectivity_13
+A0050,the device cannot communicate with the router,Network Connectivity,augmentation_Network Connectivity_14
+A0051,the wi-fi adapter cannot discover available networks,Network Connectivity,augmentation_Network Connectivity_15
+A0052,internet access disappears during online meetings,Network Connectivity,augmentation_Network Connectivity_16
+A0053,the wireless connection disconnects every few minutes,Network Connectivity,augmentation_Network Connectivity_17
+A0054,my network settings report an invalid ip configuration,Network Connectivity,augmentation_Network Connectivity_18
+A0055,the connection to the campus router has failed,Network Connectivity,augmentation_Network Connectivity_19
+A0056,the internet gateway is unreachable,Network Connectivity,augmentation_Network Connectivity_20
+A0057,my device cannot join the wireless network,Network Connectivity,augmentation_Network Connectivity_21
+A0058,the connection speed drops significantly,Network Connectivity,augmentation_Network Connectivity_22
+A0059,the local network is experiencing connection failures,Network Connectivity,augmentation_Network Connectivity_23
+A0060,the vpn authentication succeeds but connection fails,Network Connectivity,augmentation_Network Connectivity_24
+A0061,the wireless access point is not responding,Network Connectivity,augmentation_Network Connectivity_25
+A0062,my network cable is connected but internet is unavailable,Network Connectivity,augmentation_Network Connectivity_26
+A0063,the campus network has frequent interruptions,Network Connectivity,augmentation_Network Connectivity_27
+A0064,my device loses connectivity after connecting,Network Connectivity,augmentation_Network Connectivity_28
+A0065,the internet service reports a dns timeout,Network Connectivity,augmentation_Network Connectivity_29
+A0066,there is limited network connectivity,Network Connectivity,augmentation_Network Connectivity_30
+A0067,the wifi signal strength is very low,Network Connectivity,augmentation_Network Connectivity_31
+A0068,the network gateway does not respond,Network Connectivity,augmentation_Network Connectivity_32
+A0069,internet traffic is not reaching the server,Network Connectivity,augmentation_Network Connectivity_33
+A0070,the connection to the wireless router keeps dropping,Network Connectivity,augmentation_Network Connectivity_34
+A0071,the installed application crashes at startup,Software Issues,augmentation_Software Issues_0
+A0072,my programming ide freezes,Software Issues,augmentation_Software Issues_1
+A0073,the software installation cannot complete,Software Issues,augmentation_Software Issues_2
+A0074,the application displays a runtime error,Software Issues,augmentation_Software Issues_3
+A0075,my spreadsheet program stops responding,Software Issues,augmentation_Software Issues_4
+A0076,the software update fails repeatedly,Software Issues,augmentation_Software Issues_5
+A0077,i cannot launch the development environment,Software Issues,augmentation_Software Issues_6
+A0078,the application reports a missing dependency,Software Issues,augmentation_Software Issues_7
+A0079,my compiler installation is corrupted,Software Issues,augmentation_Software Issues_8
+A0080,the program terminates unexpectedly,Software Issues,augmentation_Software Issues_9
+A0081,the application requires licence activation,Software Issues,augmentation_Software Issues_10
+A0082,the document editing software fails to start,Software Issues,augmentation_Software Issues_11
+A0083,the installed program has compatibility problems,Software Issues,augmentation_Software Issues_12
+A0084,my python package produces an import error,Software Issues,augmentation_Software Issues_13
+A0085,the desktop application displays an error message,Software Issues,augmentation_Software Issues_14
+A0086,the installed program cannot execute,Software Issues,augmentation_Software Issues_15
+A0087,my application freezes during startup,Software Issues,augmentation_Software Issues_16
+A0088,the software installer reports an error,Software Issues,augmentation_Software Issues_17
+A0089,the code editor crashes when opening a project,Software Issues,augmentation_Software Issues_18
+A0090,my document editor stops working unexpectedly,Software Issues,augmentation_Software Issues_19
+A0091,the application cannot load its required libraries,Software Issues,augmentation_Software Issues_20
+A0092,my installed program requires an update,Software Issues,augmentation_Software Issues_21
+A0093,the software registration key is invalid,Software Issues,augmentation_Software Issues_22
+A0094,the development application will not launch,Software Issues,augmentation_Software Issues_23
+A0095,the operating system update cannot finish,Software Issues,augmentation_Software Issues_24
+A0096,the programming environment reports an exception,Software Issues,augmentation_Software Issues_25
+A0097,my spreadsheet application is unresponsive,Software Issues,augmentation_Software Issues_26
+A0098,the software is incompatible with my operating system,Software Issues,augmentation_Software Issues_27
+A0099,the installed application displays a blank window,Software Issues,augmentation_Software Issues_28
+A0100,the package manager cannot install dependencies,Software Issues,augmentation_Software Issues_29
+A0101,my desktop program has stopped functioning,Software Issues,augmentation_Software Issues_30
+A0102,the application installation is incomplete,Software Issues,augmentation_Software Issues_31
+A0103,my programming compiler cannot start,Software Issues,augmentation_Software Issues_32
+A0104,the document viewer fails to open files,Software Issues,augmentation_Software Issues_33
+A0105,the installed software needs troubleshooting,Software Issues,augmentation_Software Issues_34
+A0106,several keyboard keys are physically damaged,Hardware Issues,augmentation_Hardware Issues_0
+A0107,my display screen remains black,Hardware Issues,augmentation_Hardware Issues_1
+A0108,the laptop power adapter is faulty,Hardware Issues,augmentation_Hardware Issues_2
+A0109,the printer has a paper jam,Hardware Issues,augmentation_Hardware Issues_3
+A0110,my computer fan is making unusual noises,Hardware Issues,augmentation_Hardware Issues_4
+A0111,the touchpad does not detect finger movements,Hardware Issues,augmentation_Hardware Issues_5
+A0112,the physical usb connector is broken,Hardware Issues,augmentation_Hardware Issues_6
+A0113,the hard disk makes clicking sounds,Hardware Issues,augmentation_Hardware Issues_7
+A0114,my microphone device is damaged,Hardware Issues,augmentation_Hardware Issues_8
+A0115,the desktop power supply has failed,Hardware Issues,augmentation_Hardware Issues_9
+A0116,the laptop screen is flickering,Hardware Issues,augmentation_Hardware Issues_10
+A0117,the external mouse has a damaged button,Hardware Issues,augmentation_Hardware Issues_11
+A0118,the battery cannot hold a charge,Hardware Issues,augmentation_Hardware Issues_12
+A0119,the monitor cable is damaged,Hardware Issues,augmentation_Hardware Issues_13
+A0120,the computer memory module is defective,Hardware Issues,augmentation_Hardware Issues_14
+A0121,the physical keyboard does not register keystrokes,Hardware Issues,augmentation_Hardware Issues_15
+A0122,some buttons on my laptop keyboard are stuck,Hardware Issues,augmentation_Hardware Issues_16
+A0123,the computer display has visible damage,Hardware Issues,augmentation_Hardware Issues_17
+A0124,my external monitor shows a black screen,Hardware Issues,augmentation_Hardware Issues_18
+A0125,the battery charging port is loose,Hardware Issues,augmentation_Hardware Issues_19
+A0126,my computer power button is broken,Hardware Issues,augmentation_Hardware Issues_20
+A0127,the laptop cooling fan has stopped spinning,Hardware Issues,augmentation_Hardware Issues_21
+A0128,my printer rollers are not functioning,Hardware Issues,augmentation_Hardware Issues_22
+A0129,the computer mouse sensor is damaged,Hardware Issues,augmentation_Hardware Issues_23
+A0130,the internal storage drive is failing,Hardware Issues,augmentation_Hardware Issues_24
+A0131,the laptop touchpad is physically damaged,Hardware Issues,augmentation_Hardware Issues_25
+A0132,my headset produces distorted sound,Hardware Issues,augmentation_Hardware Issues_26
+A0133,the computer microphone has stopped functioning,Hardware Issues,augmentation_Hardware Issues_27
+A0134,the desktop computer cannot power on,Hardware Issues,augmentation_Hardware Issues_28
+A0135,the laptop battery drains immediately,Hardware Issues,augmentation_Hardware Issues_29
+A0136,the external display cable is faulty,Hardware Issues,augmentation_Hardware Issues_30
+A0137,my webcam hardware cannot be detected,Hardware Issues,augmentation_Hardware Issues_31
+A0138,the computer keyboard produces incorrect characters,Hardware Issues,augmentation_Hardware Issues_32
+A0139,the projector lamp needs replacement,Hardware Issues,augmentation_Hardware Issues_33
+A0140,my laptop motherboard appears damaged,Hardware Issues,augmentation_Hardware Issues_34
+A0141,the moodle course does not display my subjects,LMS Issues,augmentation_LMS Issues_0
+A0142,i cannot access the online assessment page,LMS Issues,augmentation_LMS Issues_1
+A0143,the e learning platform rejects my coursework,LMS Issues,augmentation_LMS Issues_2
+A0144,the assignment upload deadline is not displayed,LMS Issues,augmentation_LMS Issues_3
+A0145,the learning portal does not show course resources,LMS Issues,augmentation_LMS Issues_4
+A0146,my online assessment answers were not saved,LMS Issues,augmentation_LMS Issues_5
+A0147,the course enrollment is missing in moodle,LMS Issues,augmentation_LMS Issues_6
+A0148,i cannot view the lecturer's feedback,LMS Issues,augmentation_LMS Issues_7
+A0149,my submitted coursework is not visible,LMS Issues,augmentation_LMS Issues_8
+A0150,the learning platform cannot display quiz results,LMS Issues,augmentation_LMS Issues_9
+A0151,the module resources cannot be accessed,LMS Issues,augmentation_LMS Issues_10
+A0152,the lms course content fails to load,LMS Issues,augmentation_LMS Issues_11
+A0153,the online assessment timer is incorrect,LMS Issues,augmentation_LMS Issues_12
+A0154,the moodle gradebook is unavailable,LMS Issues,augmentation_LMS Issues_13
+A0155,the digital learning platform rejects file uploads,LMS Issues,augmentation_LMS Issues_14
+A0156,the moodle learning page is not accessible,LMS Issues,augmentation_LMS Issues_15
+A0157,my submitted coursework is missing,LMS Issues,augmentation_LMS Issues_16
+A0158,the learning platform cannot open study resources,LMS Issues,augmentation_LMS Issues_17
+A0159,i am unable to view my assignment feedback,LMS Issues,augmentation_LMS Issues_18
+A0160,the course management system shows no modules,LMS Issues,augmentation_LMS Issues_19
+A0161,the online learning portal rejects my submission,LMS Issues,augmentation_LMS Issues_20
+A0162,the lecturer uploaded resources are unavailable,LMS Issues,augmentation_LMS Issues_21
+A0163,my quiz attempt was not recorded,LMS Issues,augmentation_LMS Issues_22
+A0164,the course assessment page has disappeared,LMS Issues,augmentation_LMS Issues_23
+A0165,the learning system does not save my answers,LMS Issues,augmentation_LMS Issues_24
+A0166,i cannot retrieve the online course documents,LMS Issues,augmentation_LMS Issues_25
+A0167,the lms assessment results are missing,LMS Issues,augmentation_LMS Issues_26
+A0168,my learning platform enrollment is incorrect,LMS Issues,augmentation_LMS Issues_27
+A0169,the assignment submission portal reports a failure,LMS Issues,augmentation_LMS Issues_28
+A0170,i cannot view educational videos in the course portal,LMS Issues,augmentation_LMS Issues_29
+A0171,the online course resources are not visible,LMS Issues,augmentation_LMS Issues_30
+A0172,my moodle dashboard has missing subjects,LMS Issues,augmentation_LMS Issues_31
+A0173,the digital learning system cannot display feedback,LMS Issues,augmentation_LMS Issues_32
+A0174,the online examination page is not responding,LMS Issues,augmentation_LMS Issues_33
+A0175,the learning management platform rejects my assignment,LMS Issues,augmentation_LMS Issues_34

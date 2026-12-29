@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.aws/
+.pytest_cache/
+deployment.json
+registry/
+build/

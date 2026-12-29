@@ -1,0 +1,51 @@
+ticket_id,description,category,template_group,prediction,correct
+R014,The network adapter cannot acquire a valid address,Network Connectivity,release_Network Connectivity_3,Network Connectivity,True
+R040,The built-in webcam appears to be physically damaged,Hardware Issues,release_Hardware Issues_9,Hardware Issues,True
+R031,Several physical keys on my keyboard have stopped working,Hardware Issues,release_Hardware Issues_0,Hardware Issues,True
+R046,The Moodle dashboard displays an incorrect enrollment,LMS Issues,release_LMS Issues_5,LMS Issues,True
+R018,Wireless internet is unusually slow in the library,Network Connectivity,release_Network Connectivity_7,Network Connectivity,True
+R049,My assessment marks are missing from the LMS gradebook,LMS Issues,release_LMS Issues_8,LMS Issues,True
+R027,The statistics program cannot load its dependencies,Software Issues,release_Software Issues_6,Software Issues,True
+R026,The operating system update becomes stuck,Software Issues,release_Software Issues_5,Software Issues,True
+R033,The external monitor displays distorted colours,Hardware Issues,release_Hardware Issues_2,Hardware Issues,True
+R020,My laptop loses internet connectivity during meetings,Network Connectivity,release_Network Connectivity_9,Network Connectivity,True
+R013,My device connects to WiFi but websites remain unreachable,Network Connectivity,release_Network Connectivity_2,Network Connectivity,True
+R005,I need to recover access to my university mailbox,Account Access,release_Account Access_4,Account Access,True
+R038,The projector produces no visible image,Hardware Issues,release_Hardware Issues_7,Hardware Issues,True
+R009,I cannot complete the account security challenge,Account Access,release_Account Access_8,Account Access,True
+R004,The login verification message never reaches me,Account Access,release_Account Access_3,Account Access,True
+R007,The sign-in service does not recognize my identity,Account Access,release_Account Access_6,Account Access,True
+R042,My coursework upload is rejected by the submission portal,LMS Issues,release_LMS Issues_1,LMS Issues,True
+R047,The online examination timer stops unexpectedly,LMS Issues,release_LMS Issues_6,LMS Issues,True
+R048,The recorded lesson cannot play within the learning portal,LMS Issues,release_LMS Issues_7,LMS Issues,True
+R016,The university VPN cannot establish a secure connection,Network Connectivity,release_Network Connectivity_5,Network Connectivity,True
+R010,My university login stopped working after a password change,Account Access,release_Account Access_9,Account Access,True
+R017,My browser reports a DNS resolution failure,Network Connectivity,release_Network Connectivity_6,Network Connectivity,True
+R025,My Java development environment will not launch,Software Issues,release_Software Issues_4,Software Issues,True
+R035,The computer cooling fan produces a grinding noise,Hardware Issues,release_Hardware Issues_4,Hardware Issues,True
+R032,The laptop does not charge when plugged into the adapter,Hardware Issues,release_Hardware Issues_1,Hardware Issues,True
+R001,My institutional email says my password is incorrect,Account Access,release_Account Access_0,Account Access,True
+R045,My assignment feedback is missing from the course page,LMS Issues,release_LMS Issues_4,LMS Issues,True
+R028,My document editor becomes unresponsive when saving,Software Issues,release_Software Issues_7,Software Issues,True
+R034,My printer continuously jams the paper,Hardware Issues,release_Hardware Issues_3,Hardware Issues,True
+R006,My account remains locked after changing the password,Account Access,release_Account Access_5,Account Access,True
+R030,The PDF viewing program cannot render documents,Software Issues,release_Software Issues_9,Software Issues,True
+R012,Internet access stops whenever I enter the laboratory,Network Connectivity,release_Network Connectivity_1,Network Connectivity,True
+R037,My mouse buttons do not register clicks,Hardware Issues,release_Hardware Issues_6,Hardware Issues,True
+R002,I am unable to authenticate using my student credentials,Account Access,release_Account Access_1,Account Access,True
+R022,My code editor fails during application startup,Software Issues,release_Software Issues_1,Software Issues,True
+R003,My user account has been temporarily suspended,Account Access,release_Account Access_2,Account Access,True
+R044,The online quiz does not save my selected answers,LMS Issues,release_LMS Issues_3,LMS Issues,True
+R036,The USB connector has become physically loose,Hardware Issues,release_Hardware Issues_5,Hardware Issues,True
+R024,The desktop application reports an unexpected exception,Software Issues,release_Software Issues_3,Software Issues,True
+R041,The learning platform cannot display my registered courses,LMS Issues,release_LMS Issues_0,LMS Issues,True
+R011,The campus WiFi disappears from my available networks,Network Connectivity,release_Network Connectivity_0,Network Connectivity,True
+R023,The software installer cannot locate a required component,Software Issues,release_Software Issues_2,Software Issues,True
+R019,The connection to the network gateway times out,Network Connectivity,release_Network Connectivity_8,Network Connectivity,True
+R050,The course submission page does not confirm my uploaded file,LMS Issues,release_LMS Issues_9,LMS Issues,True
+R021,The spreadsheet application closes whenever I open a file,Software Issues,release_Software Issues_0,Software Issues,True
+R008,My registration verification link is invalid,Account Access,release_Account Access_7,Account Access,True
+R043,I cannot retrieve the lecturer's uploaded study materials,LMS Issues,release_LMS Issues_2,LMS Issues,True
+R015,The wired internet connection frequently drops,Network Connectivity,release_Network Connectivity_4,Network Connectivity,True
+R029,The installed application reports an expired licence,Software Issues,release_Software Issues_8,Software Issues,True
+R039,The laptop touchpad has stopped detecting movement,Hardware Issues,release_Hardware Issues_8,Hardware Issues,True

@@ -1,0 +1,4 @@
+Actual baseline validation accuracy: 0.7000
+Actual baseline macro-F1: 0.7000
+Registration allowed: False
+Registration callback calls: 0
