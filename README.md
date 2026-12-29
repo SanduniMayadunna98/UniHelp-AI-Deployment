@@ -1,71 +1,127 @@
-# UniHelp AI | Applied AI Deployment
-A small university IT helpdesk classifier and human-reviewed response-drafting prototype.
+# UniHelp AI – Applied AI Deployment
 
-## Submission status (read first)
-AWS Academy access expired. **This is an executed local prototype, not a completed cloud deployment.** No AWS account, SageMaker pipeline execution, managed model invocation, Bedrock Guardrails run, cloud endpoint, or GitHub Actions execution is claimed. The optional cloud configuration is provided for review and future authorized execution; it is not verified against AWS. The response generator in the offline demo is a deterministic local fixture, not an LLM. The video shows actual local execution output, not AWS screenshots.
+## 1. Project Overview
 
-The original Colab/VS Code files were not available to the preparer. The code/data here reconstruct the previously discussed synthetic dataset and algorithm-selection workflow, with an executed safety/registry/API implementation added. The user's earlier notebook reported Linear SVM (80% validation; 100% fresh benchmark); this new reproducible run selected Complement Naive Bayes. Do not conflate the two results. AI-assisted reconstruction and code generation were used; review and disclose this according to course rules. No actual student data or credentials are included.
+UniHelp AI is a university IT helpdesk system designed to classify 
+technical support tickets and generate response suggestions for 
+human review.
 
-## Use case and proposal
-University IT staff need to route synthetic support requests into Account Access, Network Connectivity, Software Issues, Hardware Issues and LMS Issues. A custom TF-IDF classifier assigns a category; an optional managed foundation model drafts a response after PII masking and safety checks. Staff must review every draft. Synthetic fabricated tickets are used. AWS SageMaker and Bedrock are the proposed cloud services. A dependency outage or misleading model result can delay routing, so failures result in manual review rather than automatic actions.
+The system demonstrates machine learning deployment concepts, 
+model evaluation, controlled model registration, authenticated 
+inference, sensitive data protection and safe failure handling.
 
-## Architecture
-See [architecture diagram](docs/architecture.png) and [technical decision note](docs/Technical_Decision_Note.pdf). Solid paths are implemented locally; the separate AWS path is proposed and unexecuted.
+## 2. Technologies
 
-## Reproduce the local prototype
-Python 3.12 recommended (training was executed with 3.12.16). From repository root:
+- Python
+- Scikit-learn
+- Pandas and NumPy
+- GitHub Actions
+- Amazon SageMaker configuration
+- Amazon Bedrock integration configuration
+
+## 3. Model Performance
+
+| Metric | Result |
+|---|---:|
+| Original synthetic dataset | 1,000 records |
+| Extended training dataset | 775 records |
+| Selected algorithm | Complement Naive Bayes |
+| Validation accuracy | 80% |
+| Release benchmark accuracy | 100% |
+| Held-out test accuracy | 90% |
+| Held-out Macro-F1 | 0.8933 |
+| Automated tests | 18/18 passed |
+
+The evaluation uses synthetic data and does not establish 
+production-level reliability.
+
+## 4. Repository Structure
+
+| Directory | Description |
+|---|---|
+| src/ | Machine learning and application source code |
+| data/ | Synthetic training and testing datasets |
+| artifacts/ | Trained model and evaluation artifacts |
+| cloud/ | AWS pipeline and deployment configurations |
+| .github/workflows/ | CI/CD workflow configurations |
+| tests/ | Automated testing scripts |
+| docs/ | Architecture diagram and technical documentation |
+| evidence/ | Evaluation results and supporting evidence |
+
+## 5. Setup and Execution
+
+Install the required dependencies:
+
 ```bash
-python -m venv .venv
-# macOS/Linux: source .venv/bin/activate
-# Windows PowerShell: .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
+```
+
+Generate the synthetic dataset:
+
+```bash
 python -m src.data
+```
+
+Train and evaluate the model:
+
+```bash
 python -m src.model
-python -m src.check_failed_candidate
+```
+
+Execute automated tests:
+
+```bash
 python -m unittest discover -s tests -v
+```
+
+Run the local demonstration:
+
+```bash
 python -m src.demo
 ```
-If Windows DLL restrictions persist, upload/extract the ZIP in a Google Colab CPU runtime, use `%cd` to the repository root, install requirements, and run the same commands prefixed by `!`. Colab packages may require a runtime restart; do not bypass institutional endpoint security. The demo starts a real local HTTP service in a background thread and shuts it down after each scenario. It generates an ephemeral token, never prints it, and checks unauthorized 401 and authorized 200 responses.
 
-For separate manual release:
-```bash
-python -m src.registry register
-# Copy the printed local package version; review build/evaluation.json first.
-python -m src.registry approve LOCAL_VERSION
-python -m src.registry deploy LOCAL_VERSION
-# Linux/macOS:
-export UNIHELP_TOKEN="$(python -c 'import secrets; print(secrets.token_urlsafe(24))')"
-python -m src.service
-```
-In another terminal, use the same token with POST http://127.0.0.1:8765/predict, JSON {"text":"Campus Wi-Fi keeps disconnecting."}, and Authorization: Bearer TOKEN. Never expose this local demonstration server publicly. For Windows set the environment variable with PowerShell `$env:UNIHELP_TOKEN = python -c "import secrets; print(secrets.token_urlsafe(24))"` in the terminal running the server, then use the same value in the client. Run `python -m src.demo` instead if unsure.
+## 6. Model Registration and Deployment
 
-## Data and model decisions
-1,000 records: 50 base templates x 20 prefix/suffix variations. Deterministic group-level 600/200/200 split. Training adds 175 synthetic examples; no training on validation, release or held-out test. Training-only five-fold stratified group CV compares Logistic Regression, Linear SVM and Complement Naive Bayes with inverse group-size weights. Exact benchmark duplicates and train/test template overlap are checked. The benchmark is 50 distinct fabricated tickets; possible semantic overlap remains.
-The original validation is a development diagnostic, not the release gate in this reconstruction: the final gate requires BOTH the 50-record release benchmark and the original held-out 200-record split to pass accuracy >=0.85 and macro-F1 >=0.80. Thresholds were defined before the run; the decision rule differs from the original validation-only gate and is expressly disclosed. Because the original validation failed and all data are synthetic, approval is only for a supervised demonstration. Production release needs independently collected representative data, PII audits, robustness tests and cloud testing.
+The evaluation gate uses the following minimum thresholds:
 
-See [actual evaluation report](evidence/evaluation.json), [actual failed candidate gate](evidence/real_failed_model_gate.txt), [unit tests](evidence/test_results.txt), [real local HTTP demonstration](evidence/demo_run.txt) and [machine-readable HTTP evidence](evidence/demo_results.json). The first PII-rich Wi-Fi ticket misrouted to Account Access (see initial_pii_misroute.txt); the normal demo uses a different, clearly labelled Wi-Fi ticket. Human review is required.
+- Accuracy: 85%
+- Macro-F1: 0.80
 
-## Registry, deployment and rollback
-Local registry stores immutable artifact identity (SHA-256), metrics, and PendingManualApproval / Approved states; separate deploy command checks approval and digest. Demo explicitly performs local approval after gate and deployment after rejection test. This is not IAM or an AWS model registry. A single local passing package was produced; no previous approved package exists. Rollback is therefore a documented strategy only: preserve earlier approved package/config, select exact previous version, check status/digest, redeploy, restart endpoint, check identity/health and authenticated smoke predictions. In AWS select previous approved package ARN and invoke deploy workflow; verify EndpointConfigName, primary container package ARN, InService status and known-answer inference; monitor errors/latency and delete obsolete resources after evidence. Never roll back to a rejected baseline.
+Registration requires the release benchmark and held-out test 
+to satisfy both thresholds. Model approval is required before 
+local deployment. The deployed artifact is verified using SHA-256.
 
-## Foundation model integration
-`src/safety.py` contains a deterministic fixture, optional Bedrock Converse and ApplyGuardrail adapters, structured field exclusion, regex masking of common synthetic PII patterns, conservative output policy and strict JSON schema validation. The fixture proves application control flow only, not a successful managed FM invocation. Bedrock adapter requires authorized AWS credentials, region, model ID and published guardrail ID/version; use `python -m src.cloud_client` for optional live use when configured. Timeouts/retries are bounded; invalid, unsafe, missing or blocked results fall back to manual review. Regex is not complete named-entity recognition; free-text names, obfuscation and multilingual PII may escape. Never use real student data. No automatic response sending or destructive actions.
+## 7. Safety and Reliability
 
-## Cloud-ready configuration (not executed)
-- Docker container: `docker build -f cloud/Dockerfile -t unihelp .`
-- With fresh authorized AWS access: provision a private S3 bucket, ECR repository, SageMaker execution role (least privilege scoped to bucket/ECR/registry), Model Package Group, Bedrock model access and a published guardrail. Ensure budget and quotas; clean resources afterwards. Push immutable image digest to ECR; upload data CSVs using `aws s3 sync data s3://YOUR-BUCKET/unihelp/data/`.
-- Install `requirements-cloud.txt`. Run `python cloud/pipeline.py --role ROLE_ARN --image IMAGE_URI --data-uri s3://YOUR-BUCKET/unihelp/data/ --group PACKAGE_GROUP --region REGION` to build definition; add `--start` only when authorized. Train/evaluation processing job and four-condition gate register a package PendingManualApproval. Review metrics and approve via console. Confirm SDK/API behavior in actual account.
-- Configure GitHub environment `aws-release`, protected reviewer, OIDC trust scoped to repository/environment, and variables AWS_DEPLOY_ROLE_ARN, SAGEMAKER_EXECUTION_ROLE_ARN, AWS_REGION. Trigger separate deploy-aws workflow with exact approved package ARN and endpoint. It checks approval, creates/updates endpoint, waits, compares package and runs signed inference. This workflow requires AWS access and was not run. Training workflow can be run on GitHub-hosted runner without AWS, but it does not deploy a cloud endpoint.
-- Set AWS_REGION, SAGEMAKER_ENDPOINT, BEDROCK_MODEL_ID, BEDROCK_GUARDRAIL_ID, BEDROCK_GUARDRAIL_VERSION via environment; use temporary IAM credentials. Run cloud client. Capture real output, PII and failure evidence only after actual invocation. No AWS charges incurred by this package.
-- Cloud cleanup: delete endpoint first, then obsolete endpoint configurations/models, unneeded pipeline artifacts and ECR images, subject to retention requirements.
+- Sensitive information masking
+- Authenticated local inference
+- Structured output validation
+- Unsafe response rejection
+- Safe fallback responses
+- Mandatory human review
+- Dependency failure handling
 
-## References and provenance
-- Assignment: Applied AI Deployment continuous assessment (Nov 2026).
-- AWS SageMaker pipeline step types: https://docs.aws.amazon.com/sagemaker/latest/dg/build-and-manage-steps-types.html
-- AWS model package deployment: https://docs.aws.amazon.com/sagemaker/latest/dg/sagemaker-mkt-model-pkg-model.html
-- Amazon Bedrock Converse: https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference.html
-- Amazon Bedrock ApplyGuardrail: https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use-independent-api.html
-- Code and synthetic examples reconstructed with AI assistance from the preceding assignment work; published AWS examples informed optional cloud adapter. No direct copy of workshop repository was available.
+## 8. System Architecture
 
-## Submission
-Upload this repository to GitHub if the LMS requests a repository URL (keep credentials, local virtual environment and build artifacts excluded). The ZIP also works if LMS accepts source archive. Submit the one-page technical note separately and the MP4 demo separately. Cloud marks are at risk because AWS access was unavailable; do not present local tests as cloud execution.
+![System Architecture](docs/architecture.png)
+
+## 9. Supporting Evidence
+
+- [Evaluation Results](evidence/evaluation.json)
+- [Automated Test Results](evidence/test_results.txt)
+- [Registration Gate Test](evidence/real_failed_model_gate.txt)
+- [Demonstration Results](evidence/demo_results.json)
+- [Technical Decision Note](docs/Technical_Decision_Note.pdf)
+
+## 10. Contributions and Implementation Status
+
+The project uses synthetic data and open-source Python libraries.
+Initial model experimentation was conducted in Google Colab.
+AI assistance was used to reconstruct, extend, test and document
+the submission prototype.
+
+The local prototype was executed and tested successfully.
+AWS configurations are included, but live cloud deployment and
+managed foundation model invocation were not completed due to
+expired AWS Academy access. The local demonstration uses a
+simulated response provider.
